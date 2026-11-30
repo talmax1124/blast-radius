@@ -30,6 +30,41 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Bowers and Boston both inactive as expected. Las Vegas ran early (0-0 into the 2nd quarter) and won 16-13; Tucker and Sampson missed by game flow, and Cleveland's only TD went to Jeudy.
+    date: "2026-11-29",
+    title: "SNF LV@CLE 5-man (receiving overs + Judkins TD)",
+    result: "miss",
+    legs: [
+      { name: "Ashton Jeanty", market: "receiving yards", side: "over", line: 30.5, actual: 66, result: "hit", lean: { sport: "nfl", p: 0.63 } },
+      { name: "Michael Mayer", market: "receptions", side: "over", line: 2.5, actual: 5, result: "hit", lean: { sport: "nfl", p: 0.62 } },
+      { name: "Tre Tucker", market: "receptions", side: "over", line: 2.5, actual: 1, result: "miss", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Dylan Sampson", market: "receiving yards", side: "over", line: 23.5, actual: 20, result: "miss", lean: { sport: "nfl", p: 0.58 } },
+      { name: "Quinshon Judkins", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", lean: { sport: "nfl", p: 0.45 } },
+    ],
+  },
+  {
+    // Built at halftime of the 1 PM games from game flow; 2H lines were our estimates (Hard Rock's 2H menu not reachable).
+    // The four core legs all hit (about +1000); the optional Taylor 2H TD add-on missed. Swap-ins London (36 vs 35.5) and Tate (79 vs 30.5) also hit.
+    date: "2026-11-29",
+    title: "1 PM halftime 2H slip (4 games), estimated lines",
+    result: "hit",
+    legs: [
+      { name: "Jonathan Taylor", market: "2H rush + rec yards", side: "over", line: 55.5, actual: 58, result: "hit" },
+      { name: "Trevor Lawrence", market: "2H passing yards", side: "under", line: 95.5, actual: 91, result: "hit" },
+      { name: "Cam Ward", market: "2H passing yards", side: "over", line: 110.5, actual: 159, result: "hit" },
+      { name: "Bijan Robinson", market: "2H rush + rec yards", side: "over", line: 50.5, actual: 87, result: "hit" },
+    ],
+  },
+  {
+    // Optional booster on the halftime slip: Indy's only 2H rushing TD went to Richardson.
+    date: "2026-11-29",
+    title: "1 PM halftime 2H slip + Jonathan Taylor 2H TD add-on",
+    result: "miss",
+    legs: [
+      { name: "Jonathan Taylor", market: "2H anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss" },
+    ],
+  },
+  {
     // Placed on Kalshi (6-market combo, $4.81 to win $79.11, bought at halftime 24-5). Missed on the two legs flagged as weakest:
     // Warren needed 31 2H yards at 2.4 a carry (got 22), and Denver's offense never reached the end zone.
     date: "2026-11-27",
