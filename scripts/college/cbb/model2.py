@@ -73,11 +73,13 @@ def solve(rows, n, pen, prior, iters=300, tol=1e-9):
     b = [pen[i] * prior[i] for i in range(n)]
     for i in range(n):
         A[i][i] += pen[i]
-    for xs, y in rows:
+    for row in rows:
+        xs, y = row[0], row[1]
+        w = row[2] if len(row) > 2 else 1.0
         for i, vi in xs:
-            b[i] += vi * y
+            b[i] += w * vi * y
             for j, vj in xs:
-                A[i][j] += vi * vj
+                A[i][j] += w * vi * vj
     A = [list(d.items()) for d in A]
     mv = lambda v: [sum(a * v[j] for j, a in r) for r in A]
     x = list(prior)
@@ -112,9 +114,23 @@ def d1_teams(games, min_games=8):
     return {t for t, n in c.items() if n >= min_games}
 
 
-def fit(games, prior=None, lam=10.0, rho=0.7, d1=None):
-    """Returns ratings dict: mu, h, o{t}, d{t}, mu_p, t{t}. Teams outside `d1` start at NON_D1."""
+def _age_days(a, b):
+    import datetime as dt
+    da = dt.date(int(a[:4]), int(a[4:6]), int(a[6:]))
+    db = dt.date(int(b[:4]), int(b[4:6]), int(b[6:]))
+    return (db - da).days
+
+
+def fit(games, prior=None, lam=10.0, rho=0.7, d1=None, odds=None, mkt_w=0.0, half_life=None, ref=None):
+    """Returns ratings dict: mu, h, o{t}, d{t}, mu_p, t{t}. Teams outside `d1` start at NON_D1.
+
+    odds/mkt_w: each past game's DraftKings closing spread and total are added as extra observations of
+      the home-minus-away and home-plus-away efficiency (weight mkt_w), so the ratings also absorb what the
+      market knew (transfers, injuries, lineup news) when it priced those games.
+    half_life: down-weight older games (days before `ref`, a YYYYMMDD date)."""
     d1 = d1 if d1 is not None else d1_teams(games)
+    ref = ref or max((g["date"] for g in games), default=None)
+    wt = (lambda g: 0.5 ** (_age_days(g["date"], ref) / half_life)) if half_life and ref else (lambda g: 1.0)
     teams = sorted({g["home_id"] for g in games} | {g["away_id"] for g in games} | set((prior or {}).get("o", {})))
     idx = {t: i for i, t in enumerate(teams)}
     T = len(teams)
@@ -124,8 +140,16 @@ def fit(games, prior=None, lam=10.0, rho=0.7, d1=None):
     rows = []
     for g in games:
         loc = 0 if g["neutral"] else 1
-        rows.append(([(idx[g["home_id"]], 1.0), (T + idx[g["away_id"]], -1.0), (MU, 1.0)] + ([(H, 1.0)] if loc else []), g["eff_h"]))
-        rows.append(([(idx[g["away_id"]], 1.0), (T + idx[g["home_id"]], -1.0), (MU, 1.0)] + ([(H, -1.0)] if loc else []), g["eff_a"]))
+        w = wt(g)
+        hi, ai = idx[g["home_id"]], idx[g["away_id"]]
+        rows.append(([(hi, 1.0), (T + ai, -1.0), (MU, 1.0)] + ([(H, 1.0)] if loc else []), g["eff_h"], w))
+        rows.append(([(ai, 1.0), (T + hi, -1.0), (MU, 1.0)] + ([(H, -1.0)] if loc else []), g["eff_a"], w))
+        o = (odds or {}).get(g["id"]) if mkt_w else None
+        if o and o.get("spread_home_close") is not None:
+            rows.append(([(hi, 1.0), (T + ai, -1.0), (ai, -1.0), (T + hi, 1.0)] + ([(H, 2.0)] if loc else []),
+                         100.0 * -o["spread_home_close"] / g["poss"], w * mkt_w))
+        if o and o.get("total_close") is not None:
+            rows.append(([(hi, 1.0), (T + ai, -1.0), (ai, 1.0), (T + hi, -1.0), (MU, 2.0)], 100.0 * o["total_close"] / g["poss"], w * mkt_w))
     pr = [0.0] * n
     pen = [lam] * n
     pen[MU] = pen[H] = 1e-6
@@ -139,7 +163,7 @@ def fit(games, prior=None, lam=10.0, rho=0.7, d1=None):
     x = solve(rows, n, pen, pr)
     # pace: t (0..T-1), mu_p
     n2 = T + 1
-    rows2 = [([(idx[g["home_id"]], 1.0), (idx[g["away_id"]], 1.0), (T, 1.0)], g["poss"]) for g in games]
+    rows2 = [([(idx[g["home_id"]], 1.0), (idx[g["away_id"]], 1.0), (T, 1.0)], g["poss"], wt(g)) for g in games]
     pr2 = [0.0] * n2
     pen2 = [lam] * n2
     pen2[T] = 1e-6
