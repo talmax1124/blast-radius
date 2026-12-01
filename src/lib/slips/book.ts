@@ -30,6 +30,60 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Placed on Hard Rock as a free promo pick (4-leg SGP at 12.30x), built at halftime (CAR 17-7) as full-game "reach" numbers.
+    // Missed only on Egbuka, who was held without a 2H catch until garbage time (74). Mayfield 323, Otton 60, Hubbard 3 TDs.
+    date: "2026-11-30",
+    title: "Placed: MNF CAR@TB halftime 4-leg SGP (free pick, 12.30x)",
+    result: "miss",
+    legs: [
+      { name: "Baker Mayfield", market: "passing yards", side: "over", line: 249.5, actual: 323, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Emeka Egbuka", market: "receiving yards", side: "over", line: 89.5, actual: 74, result: "miss", lean: { sport: "nfl", p: 0.58 } },
+      { name: "Cade Otton", market: "receiving yards", side: "over", line: 39.5, actual: 60, result: "hit", lean: { sport: "nfl", p: 0.57 } },
+      { name: "Chuba Hubbard", market: "2+ touchdowns", side: "over", line: 1.5, actual: 3, result: "hit", lean: { sport: "nfl", p: 0.35 } },
+    ],
+  },
+  {
+    // Placed on Chalkboard with the 3s-count-as-4 promo. Hauser (promo 8 vs 9.5) played 14 minutes in a 24-point Boston win.
+    // Risacher was not on either NO/SAC roster (void). Every other leg hit; Dobson's game ended 1-0 in OT.
+    date: "2026-11-30",
+    title: "Placed: Chalkboard NBA + NHL (3s = 4 pts promo)",
+    result: "miss",
+    legs: [
+      { name: "Sam Hauser", market: "points (3s count 4)", side: "over", line: 9.5, actual: 8, result: "miss", lean: { sport: "nba", p: 0.67 } },
+      { name: "Walker Kessler", market: "rebounds", side: "over", line: 9.5, actual: 12, result: "hit", lean: { sport: "nba", p: 0.62 } },
+      { name: "Alperen Sengun", market: "threes", side: "over", line: 0.5, actual: 1, result: "hit", lean: { sport: "nba", p: 0.62 } },
+      { name: "Neemias Queta", market: "assists", side: "over", line: 1.5, actual: 2, result: "hit" },
+      { name: "Derrick White", market: "threes", side: "under", line: 2.5, actual: 2, result: "hit", lean: { sport: "nba", p: 0.585 } },
+      { name: "Zaccharie Risacher", market: "assists", side: "under", line: 1.5, actual: null, result: "void" },
+      { name: "Noah Dobson", market: "points", side: "under", line: 0.5, actual: 0, result: "hit", lean: { sport: "nhl", p: 0.68 } },
+    ],
+  },
+  {
+    // Placed on Chalkboard after Castle and Caruso were not offered; the optional Irving TD also scored (twice).
+    date: "2026-11-30",
+    title: "Placed: Chalkboard NBA + MNF (Queta, Young, Otton)",
+    result: "hit",
+    legs: [
+      { name: "Neemias Queta", market: "assists", side: "over", line: 1.5, actual: 2, result: "hit", price: -172, lean: { sport: "nba", p: 0.59 } },
+      { name: "Bryce Young", market: "passing yards", side: "over", line: 237.5, actual: 304, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Cade Otton", market: "receptions", side: "over", line: 2.5, actual: 5, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+    ],
+  },
+  {
+    // Built on injuries (3 TB DBs out, 2 CAR LBs out, Jalen McMillan inactive) and goal-line roles. Both TD legs hit (Irving 2, Hubbard 3);
+    // Metchie had one 5-yard catch.
+    date: "2026-11-30",
+    title: "MNF CAR@TB 4-man + Irving/Hubbard TDs",
+    result: "miss",
+    legs: [
+      { name: "Bryce Young", market: "passing yards", side: "over", line: 237.5, actual: 304, result: "hit" },
+      { name: "John Metchie III", market: "receiving yards", side: "over", line: 8.5, actual: 5, result: "miss", lean: { sport: "nfl", p: 0.66 } },
+      { name: "Cade Otton", market: "receptions", side: "over", line: 2.5, actual: 5, result: "hit" },
+      { name: "Bucky Irving", market: "anytime touchdown", side: "over", line: 0.5, actual: 2, result: "hit", lean: { sport: "nfl", p: 0.55 } },
+      { name: "Chuba Hubbard", market: "anytime touchdown (add-on)", side: "over", line: 0.5, actual: 3, result: "hit", lean: { sport: "nfl", p: 0.42 } },
+    ],
+  },
+  {
     // Bowers and Boston both inactive as expected. Las Vegas ran early (0-0 into the 2nd quarter) and won 16-13; Tucker and Sampson missed by game flow, and Cleveland's only TD went to Jeudy.
     date: "2026-11-29",
     title: "SNF LV@CLE 5-man (receiving overs + Judkins TD)",
