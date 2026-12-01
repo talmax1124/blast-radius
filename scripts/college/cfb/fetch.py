@@ -158,7 +158,7 @@ def main():
         cache_path = os.path.join(DATA, "odds_cache.json")
         cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
         # 2024: results only (prior for 2025). 2025: full extra backtest season. 2026: current.
-        for season, weeks, want_odds in ((2024, range(1, 16), False), (2025, range(1, 16), True), (2026, range(1, 14), True)):
+        for season, weeks, want_odds in ((2024, range(1, 16), False), (2025, range(1, 16), True), (2026, range(1, 16), True)):
             print(f"fetching {season} ...")
             gs = fetch_season(season, weeks)
             if want_odds:
