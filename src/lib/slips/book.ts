@@ -30,6 +30,30 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Placed on Chalkboard ($5, 16.65x). 0 for 5: every log was inflated by early-season games against weak non-conference
+    // opponents, and all five players faced power-conference teams (ACC/SEC Challenge, Duke-Florida). Dent missed by one assist.
+    date: "2026-12-01",
+    title: "Placed: Chalkboard CBB 5-pick (last-8 game logs)",
+    result: "miss",
+    legs: [
+      { name: "Sebastian Rancik", market: "points", side: "over", line: 17.5, actual: 14, result: "miss", lean: { sport: "nba", p: 0.72 } },
+      { name: "Donovan Dent", market: "assists", side: "over", line: 8.5, actual: 8, result: "miss", lean: { sport: "nba", p: 0.7 } },
+      { name: "Devin Royal", market: "rebounds", side: "over", line: 6.5, actual: 5, result: "miss", lean: { sport: "nba", p: 0.65 } },
+      { name: "Paul McNeil Jr.", market: "assists + rebounds", side: "over", line: 5.5, actual: 4, result: "miss", lean: { sport: "nba", p: 0.72 } },
+      { name: "Patrick Ngongba II", market: "rebounds", side: "over", line: 6.5, actual: 5, result: "miss", lean: { sport: "nba", p: 0.68 } },
+    ],
+  },
+  {
+    // First live CBB v2 opener-gap picks. Hofstra lost by 10 (covered +22.5); Pitt won outright at Missouri.
+    date: "2026-12-01",
+    title: "CBB v2 opener-gap spreads",
+    result: "miss",
+    legs: [
+      { name: "Hofstra @ Saint Mary's", market: "spread (Hofstra +22.5)", side: "over", line: -22.5, actual: -10, result: "hit" },
+      { name: "Pitt @ Missouri", market: "spread (Missouri -7.5)", side: "over", line: 7.5, actual: -13, result: "miss" },
+    ],
+  },
+  {
     // Placed on Hard Rock as a free promo pick (4-leg SGP at 12.30x), built at halftime (CAR 17-7) as full-game "reach" numbers.
     // Missed only on Egbuka, who was held without a 2H catch until garbage time (74). Mayfield 323, Otton 60, Hubbard 3 TDs.
     date: "2026-11-30",
