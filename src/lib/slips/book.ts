@@ -30,6 +30,19 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Role-change picks (injuries on the player's own team). Towns was a late scratch (not on the 6 PM injury list): void.
+    // Daniels missed by one rebound. Backups: Gordon LESS 1.5 threes (1) and P.J. Washington MORE 4.5 reb (8) hit; Mikel Brown LESS 2.5 reb (6) missed.
+    date: "2026-12-02",
+    title: "NBA 4-pick (role-change overs, market-based chances)",
+    result: "miss",
+    legs: [
+      { name: "Cedric Coward", market: "assists", side: "over", line: 2.5, actual: 3, result: "hit", price: -173, lean: { sport: "nba", p: 0.61 } },
+      { name: "Dyson Daniels", market: "rebounds", side: "over", line: 7.5, actual: 7, result: "miss", price: -139, lean: { sport: "nba", p: 0.59 } },
+      { name: "Karl-Anthony Towns", market: "assists", side: "over", line: 3.5, actual: null, result: "void", price: -166 },
+      { name: "De'Andre Hunter", market: "assists", side: "over", line: 1.5, actual: 2, result: "hit", price: -164, lean: { sport: "nba", p: 0.6 } },
+    ],
+  },
+  {
     // Placed on Chalkboard ($5, 16.65x). 0 for 5: every log was inflated by early-season games against weak non-conference
     // opponents, and all five players faced power-conference teams (ACC/SEC Challenge, Duke-Florida). Dent missed by one assist.
     date: "2026-12-01",
