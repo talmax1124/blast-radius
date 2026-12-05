@@ -30,6 +30,46 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Placed on Hard Rock (4-leg SGP at +670). KC 17-10 in a 27-point game: Corum ran for 107 but did not score; Mumpfield 33,
+    // Kelce 3 for 14 (the short passes went to Walker and Emmett Johnson instead, 6 catches between them).
+    date: "2026-12-03",
+    title: "Placed: Hard Rock TNF KC@LAR 4-leg SGP (+670)",
+    result: "miss",
+    legs: [
+      { name: "Konata Mumpfield", market: "receiving yards", side: "over", line: 44.5, actual: 33, result: "miss", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Blake Corum", market: "rushing yards", side: "over", line: 70.5, actual: 107, result: "hit", lean: { sport: "nfl", p: 0.57 } },
+      { name: "Travis Kelce", market: "receiving yards", side: "over", line: 48.5, actual: 14, result: "miss", lean: { sport: "nfl", p: 0.57 } },
+      { name: "Blake Corum", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", lean: { sport: "nfl", p: 0.55 } },
+    ],
+  },
+  {
+    // Same game, Chalkboard version after inactives (Kelce receptions line dropped to 3.5; he caught 3).
+    date: "2026-12-03",
+    title: "TNF KC@LAR Chalkboard props",
+    result: "miss",
+    legs: [
+      { name: "Travis Kelce", market: "receptions", side: "over", line: 3.5, actual: 3, result: "miss", lean: { sport: "nfl", p: 0.61 } },
+      { name: "Konata Mumpfield", market: "receiving yards", side: "over", line: 45.5, actual: 33, result: "miss" },
+      { name: "Blake Corum", market: "rushing yards", side: "over", line: 70.5, actual: 107, result: "hit" },
+      { name: "Rashee Rice", market: "receiving yards", side: "over", line: 42.5, actual: 52, result: "hit", lean: { sport: "nfl", p: 0.55 } },
+      { name: "Blake Corum", market: "rush + rec touchdowns", side: "over", line: 0.5, actual: 0, result: "miss" },
+    ],
+  },
+  {
+    // Both rebound reads (Clingan, Davis: backup bigs out) and the Wiggins LESS hit. The CLE@CHI legs collapsed on minutes:
+    // Thomas played 16 (Harden, day-to-day, returned) and Okoro 18.
+    date: "2026-12-03",
+    title: "NBA Chalkboard 5-pick (role-change overs)",
+    result: "miss",
+    legs: [
+      { name: "Isaac Okoro", market: "pts+reb+ast", side: "over", line: 13.5, actual: 8, result: "miss", lean: { sport: "nba", p: 0.58 } },
+      { name: "Meleek Thomas", market: "assists", side: "over", line: 1.5, actual: 0, result: "miss", lean: { sport: "nba", p: 0.61 } },
+      { name: "Donovan Clingan", market: "rebounds", side: "over", line: 11.5, actual: 14, result: "hit", lean: { sport: "nba", p: 0.57 } },
+      { name: "Anthony Davis", market: "rebounds", side: "over", line: 9.5, actual: 14, result: "hit", lean: { sport: "nba", p: 0.57 } },
+      { name: "Andrew Wiggins", market: "threes", side: "under", line: 1.5, actual: 1, result: "hit", lean: { sport: "nba", p: 0.65 } },
+    ],
+  },
+  {
     // Role-change picks (injuries on the player's own team). Towns was a late scratch (not on the 6 PM injury list): void.
     // Daniels missed by one rebound. Backups: Gordon LESS 1.5 threes (1) and P.J. Washington MORE 4.5 reb (8) hit; Mikel Brown LESS 2.5 reb (6) missed.
     date: "2026-12-02",
