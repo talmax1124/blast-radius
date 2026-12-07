@@ -30,6 +30,55 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Game-line 6-man from yards-per-play, QB news and weather. The underdog sides all lost big (DEN 41-10, CHI 27-9, MIN by 13);
+    // the weather under and GB hit. Swapped-out legs: CIN/CLE Under 40.5 (37) and DET -6.5 (won by 8) would have hit.
+    date: "2026-12-06",
+    title: "NFL Sunday 6-man: spreads + weather under",
+    result: "miss",
+    legs: [
+      { name: "Jaguars @ Bears", market: "spread (JAX +3)", side: "over", line: -3, actual: -18, result: "miss", lean: { sport: "nfl", p: 0.55 } },
+      { name: "Packers @ Saints", market: "spread (GB -5.5)", side: "over", line: 5.5, actual: 13, result: "hit", lean: { sport: "nfl", p: 0.55 } },
+      { name: "Commanders @ Titans", market: "spread (WSH -3.5)", side: "over", line: 3.5, actual: -7, result: "miss", lean: { sport: "nfl", p: 0.53 } },
+      { name: "JAX @ CHI", market: "total points", side: "under", line: 43.5, actual: 36, result: "hit", lean: { sport: "nfl", p: 0.56 } },
+      { name: "Dolphins @ Broncos", market: "spread (MIA +16.5)", side: "over", line: -16.5, actual: -31, result: "miss", lean: { sport: "nfl", p: 0.55 } },
+      { name: "Panthers @ Vikings", market: "spread (CAR +7)", side: "over", line: -7, actual: -13, result: "miss", lean: { sport: "nfl", p: 0.53 } },
+    ],
+  },
+  {
+    // Feature-back TDs. The 4-leg anytime version (offered at +643, passed on) hit; the Gibbs 2+ upgrade missed (1 TD) and Swift missed.
+    date: "2026-12-06",
+    title: "NFL Sunday TD slip (Gibbs, McCaffrey, Cook, Irving + Swift)",
+    result: "hit",
+    legs: [
+      { name: "Jahmyr Gibbs", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", lean: { sport: "nfl", p: 0.68 } },
+      { name: "Christian McCaffrey", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", lean: { sport: "nfl", p: 0.67 } },
+      { name: "James Cook III", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", lean: { sport: "nfl", p: 0.66 } },
+      { name: "Bucky Irving", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", lean: { sport: "nfl", p: 0.57 } },
+    ],
+  },
+  {
+    date: "2026-12-06",
+    title: "NFL Sunday TD slip add-ons (Gibbs 2+, Swift)",
+    result: "miss",
+    legs: [
+      { name: "Jahmyr Gibbs", market: "2+ touchdowns", side: "over", line: 1.5, actual: 1, result: "miss", lean: { sport: "nfl", p: 0.45 } },
+      { name: "D'Andre Swift", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", lean: { sport: "nfl", p: 0.5 } },
+    ],
+  },
+  {
+    // Goff cleared by half a yard. McBride: 3 catches for 64 and a TD in a 39-38 shootout. Gordon: 7 carries in a 41-10 loss.
+    date: "2026-12-06",
+    title: "NFL Sunday 5-game player props",
+    result: "miss",
+    legs: [
+      { name: "George Kittle", market: "receiving yards", side: "over", line: 52.5, actual: 58, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Jared Goff", market: "passing yards", side: "over", line: 257.5, actual: 258, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Trey McBride", market: "receptions", side: "over", line: 6.5, actual: 3, result: "miss", lean: { sport: "nfl", p: 0.62 } },
+      { name: "Hunter Henry", market: "receiving yards", side: "over", line: 29.5, actual: 33, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Ollie Gordon II", market: "rushing yards", side: "over", line: 50.5, actual: 32, result: "miss", lean: { sport: "nfl", p: 0.58 } },
+    ],
+  },
+  {
     // Placed on Hard Rock (4-leg SGP at +670). KC 17-10 in a 27-point game: Corum ran for 107 but did not score; Mumpfield 33,
     // Kelce 3 for 14 (the short passes went to Walker and Emmett Johnson instead, 6 catches between them).
     date: "2026-12-03",
