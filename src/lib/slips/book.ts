@@ -30,6 +30,35 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // SEA 36-10. The run-heavy script came true (Charbonnet 23-111, 2 TD; Javonte 14-32), which is exactly why JSN (2 for 32) missed:
+    // a receiving over does not belong on a slip built on the favorite running it out. Emanuel Wilson (dropped on verification) ran for 87.
+    date: "2026-12-07",
+    title: "MNF DAL@SEA 4-man SGP",
+    result: "miss",
+    legs: [
+      { name: "Jaxon Smith-Njigba", market: "receiving yards", side: "over", line: 114.5, actual: 32, result: "miss", lean: { sport: "nfl", p: 0.58 } },
+      { name: "Javonte Williams", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", lean: { sport: "nfl", p: 0.57 } },
+      { name: "Javonte Williams", market: "rushing yards", side: "under", line: 57.5, actual: 32, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Zach Charbonnet", market: "rushing yards", side: "over", line: 76.5, actual: 111, result: "hit", lean: { sport: "nfl", p: 0.55 } },
+    ],
+  },
+  {
+    // Curry returned and scored 47; Draymond fed him (9 assists), the opposite of the read that a returning star cuts a passer's assists.
+    // The role-change overs/unders elsewhere went 5 for 5: Oubre 16, Barnes 7 ast, Tre Jones 6 ast, Grayson Allen 3 ast, Melton 6 pts.
+    date: "2026-12-07",
+    title: "NBA Monday legs (GS@NO + role-change picks)",
+    result: "miss",
+    legs: [
+      { name: "Draymond Green", market: "assists", side: "under", line: 5.5, actual: 9, result: "miss", lean: { sport: "nba", p: 0.58 } },
+      { name: "Zion Williamson", market: "pts+reb+ast", side: "over", line: 29.5, actual: 41, result: "hit", lean: { sport: "nba", p: 0.56 } },
+      { name: "Derik Queen", market: "rebounds", side: "over", line: 5.5, actual: 4, result: "miss", lean: { sport: "nba", p: 0.57 } },
+      { name: "Kelly Oubre Jr.", market: "points", side: "over", line: 11.5, actual: 16, result: "hit", lean: { sport: "nba", p: 0.56 } },
+      { name: "Scottie Barnes", market: "assists", side: "over", line: 4.5, actual: 7, result: "hit", lean: { sport: "nba", p: 0.59 } },
+      { name: "Tre Jones", market: "assists", side: "over", line: 4.5, actual: 6, result: "hit", lean: { sport: "nba", p: 0.58 } },
+      { name: "De'Anthony Melton", market: "points", side: "under", line: 9.5, actual: 6, result: "hit", lean: { sport: "nba", p: 0.55 } },
+    ],
+  },
+  {
     // Game-line 6-man from yards-per-play, QB news and weather. The underdog sides all lost big (DEN 41-10, CHI 27-9, MIN by 13);
     // the weather under and GB hit. Swapped-out legs: CIN/CLE Under 40.5 (37) and DET -6.5 (won by 8) would have hit.
     date: "2026-12-06",
