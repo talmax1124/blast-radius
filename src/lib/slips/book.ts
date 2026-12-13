@@ -30,6 +30,45 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Neutral site (Hinkle). Wembanyama and Harper both played; Harper's 7 assists came out of Castle's share (5). Every other leg hit.
+    date: "2026-12-11",
+    title: "NBA SGP: SA vs BOS",
+    result: "miss",
+    legs: [
+      { name: "Stephon Castle", market: "assists", side: "over", line: 6.5, actual: 5, result: "miss", price: -124, lean: { sport: "nba", p: 0.56 } },
+      { name: "Devin Vassell", market: "points", side: "over", line: 11.5, actual: 13, result: "hit", price: -114, lean: { sport: "nba", p: 0.55 } },
+      { name: "Neemias Queta", market: "assists", side: "over", line: 1.5, actual: 3, result: "hit", price: -139, lean: { sport: "nba", p: 0.57 } },
+      { name: "Derrick White", market: "threes", side: "over", line: 1.5, actual: 4, result: "hit", price: -185, lean: { sport: "nba", p: 0.62 } },
+      { name: "De'Aaron Fox", market: "threes", side: "under", line: 1.5, actual: 1, result: "hit", price: -203, lean: { sport: "nba", p: 0.63 } },
+    ],
+  },
+  {
+    // DAL -1.5 won by 34. The "close game" premise failed: Portland's starters sat late (Clingan 27 min, 10 reb). Flagg and Scoot hit.
+    date: "2026-12-10",
+    title: "NBA SGP: POR@DAL (rebounds with Lively out)",
+    result: "miss",
+    legs: [
+      { name: "Donovan Clingan", market: "rebounds", side: "over", line: 11.5, actual: 10, result: "miss", price: -131, lean: { sport: "nba", p: 0.6 } },
+      { name: "Toumani Camara", market: "rebounds", side: "over", line: 4.5, actual: 4, result: "miss", price: -158, lean: { sport: "nba", p: 0.61 } },
+      { name: "Daniel Gafford", market: "assists", side: "over", line: 1.5, actual: 1, result: "miss", price: -155, lean: { sport: "nba", p: 0.6 } },
+      { name: "Cooper Flagg", market: "assists", side: "over", line: 5.5, actual: 10, result: "hit", price: -150, lean: { sport: "nba", p: 0.56 } },
+      { name: "Scoot Henderson", market: "rebounds", side: "over", line: 2.5, actual: 3, result: "hit", price: -171, lean: { sport: "nba", p: 0.62 } },
+    ],
+  },
+  {
+    // MIN 10-9 in a defensive game (19 total vs 39.5). Henry and the Jefferson under hit; Hollins 14; Mason 38 but scored the only TD (not Jones).
+    date: "2026-12-10",
+    title: "TNF MIN@NE 4-man SGP",
+    result: "miss",
+    legs: [
+      { name: "Hunter Henry", market: "receiving yards", side: "over", line: 21.5, actual: 43, result: "hit", lean: { sport: "nfl", p: 0.65 } },
+      { name: "Mack Hollins", market: "receiving yards", side: "over", line: 30.5, actual: 14, result: "miss", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Justin Jefferson", market: "receiving yards", side: "under", line: 87.5, actual: 83, result: "hit", lean: { sport: "nfl", p: 0.6 } },
+      { name: "Jordan Mason", market: "rushing yards", side: "over", line: 49.5, actual: 38, result: "miss", lean: { sport: "nfl", p: 0.55 } },
+      { name: "Aaron Jones Sr.", market: "anytime touchdown (add-on)", side: "over", line: 0.5, actual: 0, result: "miss", lean: { sport: "nfl", p: 0.47 } },
+    ],
+  },
+  {
     // SEA 36-10. The run-heavy script came true (Charbonnet 23-111, 2 TD; Javonte 14-32), which is exactly why JSN (2 for 32) missed:
     // a receiving over does not belong on a slip built on the favorite running it out. Emanuel Wilson (dropped on verification) ran for 87.
     date: "2026-12-07",
