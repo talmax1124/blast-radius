@@ -30,6 +30,20 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Five games, proven bet types. Cook (2 TDs), London (126) and Jeanty (29) hit; McCaffrey was held out of the end zone
+    // (Kittle scored SF's TD) and Burrow threw for 217 while running one in. Swap-ins: Pitts 4 receptions hit, Kittle 20 yards missed.
+    date: "2026-12-13",
+    title: "NFL Sunday 5-game slip (TDs, WR/RB receiving, Burrow)",
+    result: "miss",
+    legs: [
+      { name: "Christian McCaffrey", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", lean: { sport: "nfl", p: 0.68 } },
+      { name: "James Cook III", market: "anytime touchdown", side: "over", line: 0.5, actual: 2, result: "hit", lean: { sport: "nfl", p: 0.68 } },
+      { name: "Drake London", market: "receiving yards", side: "over", line: 56.5, actual: 126, result: "hit", lean: { sport: "nfl", p: 0.62 } },
+      { name: "Ashton Jeanty", market: "receiving yards", side: "over", line: 26.5, actual: 29, result: "hit", lean: { sport: "nfl", p: 0.62 } },
+      { name: "Joe Burrow", market: "passing yards", side: "over", line: 268.5, actual: 217, result: "miss", lean: { sport: "nfl", p: 0.57 } },
+    ],
+  },
+  {
     // Neutral site (Hinkle). Wembanyama and Harper both played; Harper's 7 assists came out of Castle's share (5). Every other leg hit.
     date: "2026-12-11",
     title: "NBA SGP: SA vs BOS",
