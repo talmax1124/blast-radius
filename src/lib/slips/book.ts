@@ -30,6 +30,19 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Placed (DraftKings SGP). JAX 27-9, 36 total points. All four legs hit. Built only from verified legs after a recheck dropped
+    // Rudolph's under (he threw for 231), Pittman (7) and Darnell Washington (6).
+    date: "2026-12-14",
+    title: "Placed: MNF PIT@JAX 4-man (won)",
+    result: "hit",
+    legs: [
+      { name: "Pat Freiermuth", market: "receiving yards", side: "over", line: 20.5, actual: 52, result: "hit", lean: { sport: "nfl", p: 0.57 } },
+      { name: "Jakobi Meyers", market: "receiving yards", side: "over", line: 54.5, actual: 88, result: "hit", lean: { sport: "nfl", p: 0.58 } },
+      { name: "Jaylen Warren", market: "rushing yards", side: "under", line: 55.5, actual: 42, result: "hit", lean: { sport: "nfl", p: 0.55 } },
+      { name: "PIT @ JAX", market: "total points", side: "under", line: 37.5, actual: 36, result: "hit", lean: { sport: "nfl", p: 0.54 } },
+    ],
+  },
+  {
     // Five games, proven bet types. Cook (2 TDs), London (126) and Jeanty (29) hit; McCaffrey was held out of the end zone
     // (Kittle scored SF's TD) and Burrow threw for 217 while running one in. Swap-ins: Pitts 4 receptions hit, Kittle 20 yards missed.
     date: "2026-12-13",
