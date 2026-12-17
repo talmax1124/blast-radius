@@ -30,6 +30,41 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Six games, two legs each. 5/12: Booker, Harden (37 PRA), D. Mitchell (10 ast), Kessler (7) and Oubre (33) hit. da Silva went 1-9,
+    // Barnes scored 15 on 0 threes tried, Castle 0-3, Bam had 5 boards in 38 min, Collins had 2 assists, Dosunmu and Siakam 1 three each.
+    date: "2026-12-16",
+    title: "NBA 6-game 12-leg parlay (2 legs per game)",
+    result: "miss",
+    legs: [
+      { name: "Devin Booker", market: "threes", side: "over", line: 1.5, actual: 2, result: "hit", price: -189, lean: { sport: "nba", p: 0.62 } },
+      { name: "John Collins", market: "assists", side: "under", line: 1.5, actual: 2, result: "miss", price: -197, lean: { sport: "nba", p: 0.63 } },
+      { name: "James Harden", market: "pts+reb+ast", side: "over", line: 28.5, actual: 37, result: "hit", price: -125, lean: { sport: "nba", p: 0.57 } },
+      { name: "Tristan da Silva", market: "threes", side: "over", line: 2.5, actual: 1, result: "miss", price: -167, lean: { sport: "nba", p: 0.62 } },
+      { name: "Scottie Barnes", market: "points", side: "over", line: 25.5, actual: 15, result: "miss", price: -120, lean: { sport: "nba", p: 0.57 } },
+      { name: "Stephon Castle", market: "threes", side: "over", line: 1.5, actual: 0, result: "miss", price: -142, lean: { sport: "nba", p: 0.6 } },
+      { name: "Bam Adebayo", market: "rebounds", side: "over", line: 8.5, actual: 5, result: "miss", price: -135, lean: { sport: "nba", p: 0.56 } },
+      { name: "Davion Mitchell", market: "assists", side: "over", line: 7.5, actual: 10, result: "hit", price: -140, lean: { sport: "nba", p: 0.57 } },
+      { name: "Walker Kessler", market: "points", side: "under", line: 12.5, actual: 7, result: "hit", price: -127, lean: { sport: "nba", p: 0.6 } },
+      { name: "Ayo Dosunmu", market: "threes", side: "over", line: 1.5, actual: 1, result: "miss", price: -170, lean: { sport: "nba", p: 0.6 } },
+      { name: "Pascal Siakam", market: "threes", side: "over", line: 1.5, actual: 1, result: "miss", price: -134, lean: { sport: "nba", p: 0.6 } },
+      { name: "Kelly Oubre Jr.", market: "points", side: "over", line: 11.5, actual: 33, result: "hit", price: -118, lean: { sport: "nba", p: 0.56 } },
+    ],
+  },
+  {
+    // 0/5. Hachimura played 19 min in a 109-86 CHA blowout (a 3.5-point spread). da Silva 1-9 from three, Castle 0-3,
+    // Martin 2 assists in 36 min with Washington out, Bam 5 rebounds. The Flagg 27+ swap I offered would have hit (35).
+    date: "2026-12-16",
+    title: "NBA 5-leg role-change parlay",
+    result: "miss",
+    legs: [
+      { name: "Rui Hachimura", market: "points", side: "over", line: 12.5, actual: 6, result: "miss", price: -127, lean: { sport: "nba", p: 0.6 } },
+      { name: "Tristan da Silva", market: "threes", side: "over", line: 2.5, actual: 1, result: "miss", price: -167, lean: { sport: "nba", p: 0.62 } },
+      { name: "Stephon Castle", market: "threes", side: "over", line: 1.5, actual: 0, result: "miss", price: -142, lean: { sport: "nba", p: 0.6 } },
+      { name: "Caleb Martin", market: "assists", side: "over", line: 2.5, actual: 2, result: "miss", price: -143, lean: { sport: "nba", p: 0.62 } },
+      { name: "Bam Adebayo", market: "rebounds", side: "over", line: 8.5, actual: 5, result: "miss", price: -135, lean: { sport: "nba", p: 0.56 } },
+    ],
+  },
+  {
     // Placed (DraftKings SGP). JAX 27-9, 36 total points. All four legs hit. Built only from verified legs after a recheck dropped
     // Rudolph's under (he threw for 231), Pittman (7) and Darnell Washington (6).
     date: "2026-12-14",
