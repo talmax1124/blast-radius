@@ -30,6 +30,33 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Halftime Kalshi slip (SF 21-7 at the half), built after Deebo went to the locker room and kept apart from the pregame combo.
+    // Herbert (291) and CMC (113) cleared; Njoku finished 2 yards short (48) and Kittle 2 short (38) as SF ran the clock.
+    date: "2026-12-17",
+    title: "Kalshi halftime: SF@LAC (full-game reach)",
+    result: "miss",
+    legs: [
+      { name: "Justin Herbert", market: "passing yards", side: "over", line: 224.5, actual: 291, result: "hit", price: -150, lean: { sport: "nfl", p: 0.62 } },
+      { name: "David Njoku", market: "receiving yards", side: "over", line: 49.5, actual: 48, result: "miss", price: 108, lean: { sport: "nfl", p: 0.58 } },
+      { name: "George Kittle", market: "receiving yards", side: "over", line: 39.5, actual: 38, result: "miss", price: -144, lean: { sport: "nfl", p: 0.62 } },
+      { name: "Christian McCaffrey", market: "receiving yards", side: "over", line: 109.5, actual: 113, result: "hit", price: 100, lean: { sport: "nfl", p: 0.62 } },
+    ],
+  },
+  {
+    // Placed: Kalshi 5-market combo, $10 to pay $90.41. SF 31-21. CMC scored (50-yd catch), Purdy threw 3 TDs, the total stayed at 52.
+    // Herbert threw 0 INTs on 45 attempts, and CMC ran for only 39 on 15 carries (113 receiving instead).
+    date: "2026-12-17",
+    title: "Placed: Kalshi TNF SF@LAC 5-market combo",
+    result: "miss",
+    legs: [
+      { name: "Justin Herbert", market: "interceptions", side: "over", line: 0.5, actual: 0, result: "miss", price: -194, lean: { sport: "nfl", p: 0.62 } },
+      { name: "Brock Purdy", market: "passing touchdowns", side: "over", line: 1.5, actual: 3, result: "hit", price: -285, lean: { sport: "nfl", p: 0.75 } },
+      { name: "Christian McCaffrey", market: "rushing yards", side: "over", line: 59.5, actual: 39, result: "miss", price: -117, lean: { sport: "nfl", p: 0.58 } },
+      { name: "Christian McCaffrey", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", price: -257, lean: { sport: "nfl", p: 0.7 } },
+      { name: "SF @ LAC", market: "total points", side: "under", line: 55.5, actual: 52, result: "hit", price: -186, lean: { sport: "nfl", p: 0.74 } },
+    ],
+  },
+  {
     // Six games, two legs each. 5/12: Booker, Harden (37 PRA), D. Mitchell (10 ast), Kessler (7) and Oubre (33) hit. da Silva went 1-9,
     // Barnes scored 15 on 0 threes tried, Castle 0-3, Bam had 5 boards in 38 min, Collins had 2 assists, Dosunmu and Siakam 1 three each.
     date: "2026-12-16",
