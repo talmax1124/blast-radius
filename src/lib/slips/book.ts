@@ -30,6 +30,20 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // 1/5. Only JSN scored (15-yd TD). Cook ran 115 yards on 20 carries but BUF's 4 TDs all came through the air;
+    // Allen threw 296/4 and the game went 34-28 (62). Milton hit a 73-yd TD to DeVonta Smith and finished with 235.
+    date: "2026-12-19",
+    title: "Placed: Kalshi SEA@PHI + CHI@BUF 5-leg combo",
+    result: "miss",
+    legs: [
+      { name: "James Cook III", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", price: -178, lean: { sport: "nfl", p: 0.7 } },
+      { name: "Josh Allen", market: "passing yards", side: "under", line: 249.5, actual: 296, result: "miss", price: -100, lean: { sport: "nfl", p: 0.6 } },
+      { name: "CHI @ BUF", market: "total points", side: "under", line: 55.5, actual: 62, result: "miss", price: -100, lean: { sport: "nfl", p: 0.57 } },
+      { name: "Joe Milton III", market: "passing yards", side: "under", line: 174.5, actual: 235, result: "miss", price: -138, lean: { sport: "nfl", p: 0.62 } },
+      { name: "Jaxon Smith-Njigba", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", price: -117, lean: { sport: "nfl", p: 0.6 } },
+    ],
+  },
+  {
     // Halftime Kalshi slip (SF 21-7 at the half), built after Deebo went to the locker room and kept apart from the pregame combo.
     // Herbert (291) and CMC (113) cleared; Njoku finished 2 yards short (48) and Kittle 2 short (38) as SF ran the clock.
     date: "2026-12-17",
