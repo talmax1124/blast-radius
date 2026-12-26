@@ -30,6 +30,21 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // 3/5, missed by two (no promo refund). Both BUF@DEN backs were held out of the end zone in a 24-20 game where all four
+    // TDs were passes; Cook 56 rush on 16 carries, Coleman 30 on 10. JSN 29-yd TD, Stafford 191 with 2 INT, Swift 63 and 2 TDs.
+    // The 4-TD version (Swift TD instead of Swift 40+) would also have gone 3/5.
+    date: "2026-12-25",
+    title: "Placed: Kalshi Christmas 3-TD 5-man",
+    result: "miss",
+    legs: [
+      { name: "James Cook III", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", price: -156, lean: { sport: "nfl", p: 0.72 } },
+      { name: "Jonah Coleman", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", price: -108, lean: { sport: "nfl", p: 0.6 } },
+      { name: "Jaxon Smith-Njigba", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", price: 100, lean: { sport: "nfl", p: 0.6 } },
+      { name: "Matthew Stafford", market: "passing yards", side: "under", line: 249.5, actual: 191, result: "hit", price: -376, lean: { sport: "nfl", p: 0.88 } },
+      { name: "D'Andre Swift", market: "rushing yards", side: "over", line: 39.5, actual: 63, result: "hit", price: -170, lean: { sport: "nfl", p: 0.7 } },
+    ],
+  },
+  {
     // 1/5. Only JSN scored (15-yd TD). Cook ran 115 yards on 20 carries but BUF's 4 TDs all came through the air;
     // Allen threw 296/4 and the game went 34-28 (62). Milton hit a 73-yd TD to DeVonta Smith and finished with 235.
     date: "2026-12-19",
