@@ -30,15 +30,16 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
-    // About +730 at Kalshi prices at 6 PM ET, before inactives. St. Brown (ribs) was a game-time decision.
+    // Without LaPorta, Kalshi quoted 6.28x with injury protection; he was added before inactives. St. Brown (ribs) was a game-time decision.
     date: "2026-12-28",
-    title: "Placed: Kalshi MNF NYG@DET 4-man",
+    title: "Placed: Kalshi MNF NYG@DET 5-man",
     result: "open",
     legs: [
       { name: "Jahmyr Gibbs", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: -317, lean: { sport: "nfl", p: 0.77 } },
       { name: "Isaiah Likely", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: 163, lean: { sport: "nfl", p: 0.4 } },
       { name: "Malik Nabers", market: "receptions", side: "over", line: 4.5, actual: null, result: "open", price: -270, lean: { sport: "nfl", p: 0.74 } },
       { name: "Jared Goff", market: "passing yards", side: "over", line: 249.5, actual: null, result: "open", price: -133, lean: { sport: "nfl", p: 0.58 } },
+      { name: "Sam LaPorta", market: "receptions", side: "over", line: 2.5, actual: null, result: "open", price: -285, lean: { sport: "nfl", p: 0.76 } },
     ],
   },
   {
