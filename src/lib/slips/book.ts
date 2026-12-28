@@ -30,6 +30,36 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Late 6-man: already a miss because McCaffrey was held out of the end zone (KC 20-9; SF had no TD).
+    // Jeanty 56, Bowers 99 and Kittle 27 (under 70) all hit. Tuten's two legs stay open until SNF JAX@DAL is final.
+    date: "2026-12-27",
+    title: "Placed: Kalshi late 6-man (TEN@LV, SF@KC, JAX@DAL)",
+    result: "miss",
+    legs: [
+      { name: "Ashton Jeanty", market: "receiving yards", side: "over", line: 29.5, actual: 56, result: "hit", price: -144, lean: { sport: "nfl", p: 0.72 } },
+      { name: "Brock Bowers", market: "receiving yards", side: "over", line: 59.5, actual: 99, result: "hit", price: -245, lean: { sport: "nfl", p: 0.74 } },
+      { name: "Christian McCaffrey", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", price: -163, lean: { sport: "nfl", p: 0.72 } },
+      { name: "George Kittle", market: "receiving yards", side: "under", line: 69.5, actual: 27, result: "hit", price: -104, lean: { sport: "nfl", p: 0.75 } },
+      { name: "Bhayshul Tuten", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: -178, lean: { sport: "nfl", p: 0.7 } },
+      { name: "Bhayshul Tuten", market: "rushing yards", side: "over", line: 59.5, actual: null, result: "open", price: -150, lean: { sport: "nfl", p: 0.65 } },
+    ],
+  },
+  {
+    // 4/6. McMillan 117, Hubbard 124, Olave 79 (64-yd TD) and Braelon Allen 105 hit. McBride 2 catches for 22 on 9 targets
+    // in a 41-16 NO rout; Hunter Henry 2 for 17 as NE was shut out 34-0 with DeVito.
+    date: "2026-12-27",
+    title: "Placed: Kalshi 1 PM 6-man (CAR@PIT, ARI@NO, NE@NYJ)",
+    result: "miss",
+    legs: [
+      { name: "Tetairoa McMillan", market: "receiving yards", side: "over", line: 59.5, actual: 117, result: "hit", price: -133, lean: { sport: "nfl", p: 0.65 } },
+      { name: "Chuba Hubbard", market: "rushing yards", side: "over", line: 59.5, actual: 124, result: "hit", price: -257, lean: { sport: "nfl", p: 0.7 } },
+      { name: "Trey McBride", market: "receiving yards", side: "over", line: 49.5, actual: 22, result: "miss", price: -170, lean: { sport: "nfl", p: 0.8 } },
+      { name: "Chris Olave", market: "receiving yards", side: "over", line: 59.5, actual: 79, result: "hit", price: -170, lean: { sport: "nfl", p: 0.58 } },
+      { name: "Hunter Henry", market: "receiving yards", side: "over", line: 29.5, actual: 17, result: "miss", price: -122, lean: { sport: "nfl", p: 0.78 } },
+      { name: "Braelon Allen", market: "rushing yards", side: "over", line: 49.5, actual: 105, result: "hit", price: -156, lean: { sport: "nfl", p: 0.72 } },
+    ],
+  },
+  {
     // 3/5, missed by two (no promo refund). Both BUF@DEN backs were held out of the end zone in a 24-20 game where all four
     // TDs were passes; Cook 56 rush on 16 carries, Coleman 30 on 10. JSN 29-yd TD, Stafford 191 with 2 INT, Swift 63 and 2 TDs.
     // The 4-TD version (Swift TD instead of Swift 40+) would also have gone 3/5.
