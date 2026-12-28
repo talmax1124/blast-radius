@@ -12,8 +12,10 @@ export type TrackLeg = {
   side: "over" | "under";
   /** Always a half line: "60+ yards" is over 59.5. */
   line: number;
-  /** Stated chance that this side hits, 0–1. */
+  /** Stated chance that this side hits, 0–1. Held near the price: see MAX_OVER_PRICE. */
   p: number;
+  /** Our own read before it was held near the price. Scored beside p, so a real edge can still show itself. */
+  read?: number;
   /** Market cost of this side in dollars, 0–1 (a 63¢ Kalshi ask is 0.63). */
   price?: number;
   why: string;
@@ -37,6 +39,14 @@ export type TrackGame = {
 
 /** One player's box score, by stat group ("rushing") and then label ("YDS"). NBA has the single group "box". */
 export type PlayerBox = { played: boolean; stats: Record<string, Record<string, string>> };
+
+/**
+ * How far a stated chance may sit above the market. Over the 180 legs in slips/book.ts with both numbers (Oct 20 to
+ * Dec 27, 2026) the price alone beat ours, and a claimed edge did not predict a hit.
+ */
+export const MAX_OVER_PRICE = 0.03;
+/** Ceiling with no market price: legs we called 75% or better hit 26 of 41, against 83% stated. */
+export const MAX_WITHOUT_PRICE = 0.7;
 
 const num = (s: string | undefined) => {
   const n = Number.parseFloat(s ?? "0");
@@ -88,6 +98,9 @@ export function legErrors(sport: TrackSport, l: TrackLeg): string[] {
   if (!(l.line >= 0) || l.line % 1 !== 0.5) bad.push(`${at}: line must be a half line (60+ is 59.5)`);
   if (!(l.p > 0 && l.p < 1)) bad.push(`${at}: p must be between 0 and 1`);
   if (l.price !== undefined && !(l.price > 0 && l.price < 1)) bad.push(`${at}: price is the side's cost in dollars, 0 to 1`);
+  const cap = l.price === undefined ? MAX_WITHOUT_PRICE : l.price + MAX_OVER_PRICE;
+  if (l.p > cap + 1e-9) bad.push(`${at}: p ${l.p} is over the ${cap.toFixed(2)} cap; put your own number in read and lower p`);
+  if (l.read !== undefined && !(l.read > 0 && l.read < 1)) bad.push(`${at}: read must be between 0 and 1`);
   if (!l.why) bad.push(`${at}: say why`);
   return bad;
 }

@@ -6,7 +6,7 @@
  *   node --experimental-strip-types src/lib/track/cli.ts grade                  grade every open leg whose game is final
  *   node --experimental-strip-types src/lib/track/cli.ts score                  the scorecard
  *
- * picks.json is a list of { sport, event, note, legs: [{ player, market, side, line, p, price, why }] }.
+ * picks.json is a list of { sport, event, note, legs: [{ player, market, side, line, p, price, read, why }] }.
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { gradeLeg, legErrors, nameKey, pricedTally, slipResult, tally, type PlayerBox, type TrackGame, type TrackLeg, type TrackSport } from "./track.ts";
@@ -131,6 +131,9 @@ function scorecard() {
     console.log(`  ${t.hits} hit (${pct(t.hits / t.n)}), ${t.expected.toFixed(1)} expected, Brier ${t.brier.toFixed(3)}`);
     const m = pricedTally(legs);
     if (m.n) console.log(`  against the price (${m.n} legs): ours ${m.brier.toFixed(3)}, market ${m.marketBrier.toFixed(3)} (lower is better); market expected ${m.marketExpected.toFixed(1)}; return ${pct(m.roi)} per leg before fees`);
+    const reads = tally(legs.filter((l) => l.read !== undefined).map((l) => ({ ...l, p: l.read! })));
+    const held = tally(legs.filter((l) => l.read !== undefined));
+    if (reads.n) console.log(`  raw reads (${reads.n} legs): ${reads.brier.toFixed(3)} against ${held.brier.toFixed(3)} held near the price; if raw wins over 50+ legs, loosen the cap`);
     const slips = gs.map(slipResult);
     console.log(`  full slips: ${slips.filter((r) => r === "hit").length} won of ${slips.filter((r) => r === "hit" || r === "miss").length}`);
     const row = (name: string, ls: TrackLeg[]) => {

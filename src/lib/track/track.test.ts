@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { gradeLeg, legErrors, nameKey, pricedTally, slipResult, type PlayerBox, type TrackGame, type TrackLeg } from "./track.ts";
 
-const leg = (o: Partial<TrackLeg> = {}): TrackLeg => ({ player: "A", market: "rushing yards", side: "over", line: 59.5, p: 0.6, price: 0.5, why: "x", actual: null, result: "open", ...o });
+const leg = (o: Partial<TrackLeg> = {}): TrackLeg => ({ player: "A", market: "rushing yards", side: "over", line: 59.5, p: 0.5, price: 0.5, why: "x", actual: null, result: "open", ...o });
 const box = (stats: PlayerBox["stats"], played = true): PlayerBox => ({ played, stats });
 
 test("grades overs and unders on the half line", () => {
@@ -33,6 +33,12 @@ test("bad legs are refused", () => {
   assert.equal(legErrors("nfl", leg({ market: "points" })).length, 1);
   assert.equal(legErrors("nfl", leg({ line: 60 })).length, 1);
   assert.equal(legErrors("nfl", leg({ price: 63 })).length, 1);
+});
+
+test("a chance far above the price is refused, but the raw read is kept", () => {
+  assert.deepEqual(legErrors("nfl", leg({ p: 0.53, price: 0.5, read: 0.62 })), []);
+  assert.equal(legErrors("nfl", leg({ p: 0.62, price: 0.5 })).length, 1);
+  assert.equal(legErrors("nfl", leg({ p: 0.72, price: undefined })).length, 1);
 });
 
 test("return is measured against the price", () => {
