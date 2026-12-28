@@ -1,0 +1,238 @@
+[
+  {
+    "sport": "nba",
+    "event": "401910207",
+    "date": "2026-12-28",
+    "game": "NO@TOR",
+    "start": "2026-12-29T00:30Z",
+    "loggedAt": "2026-12-28T22:41:16.348Z",
+    "note": "Not placed. Raptors without Barnes and Leonard. Pelicans report clean apart from G League players. New Orleans is in centre trade talks per reports; no effect on these legs.",
+    "legs": [
+      {
+        "player": "Immanuel Quickley",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.76,
+        "why": "Cleared in 9 of his last 11; main ball handler with Barnes and Leonard out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Collin Murray-Boyles",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.7,
+        "price": 0.69,
+        "read": 0.74,
+        "why": "Cleared in 5 of his last 8; cleared in all 5 since Barnes went out and he moved into the lineup",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Zion Williamson",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.67,
+        "why": "Cleared in 8 of his last 11; no injury listing; first option every night",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Michael Porter Jr.",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.61,
+        "price": 0.6,
+        "read": 0.65,
+        "why": "Cleared in 6 of his last 8; 9 or more in each of his last 4",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910208",
+    "date": "2026-12-28",
+    "game": "CLE@BOS",
+    "start": "2026-12-29T01:00Z",
+    "loggedAt": "2026-12-28T22:41:16.415Z",
+    "note": "Not placed. Boston favoured by 10.5 and Cleveland on a back-to-back, so blowout minutes are the main risk. Mitchell and Harden not on the 5:30 report.",
+    "legs": [
+      {
+        "player": "Derrick White",
+        "market": "threes",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.71,
+        "price": 0.69,
+        "read": 0.78,
+        "why": "Cleared in 10 of his last 11; steady volume from three, home and rested since Christmas",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Donovan Mitchell",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.72,
+        "why": "Cleared in 10 of his last 12; 18 or more in 20 straight; back-to-back holds this near the price",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jayson Tatum",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.68,
+        "why": "Cleared in 8 of his last 11; runs much of the offence",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "James Harden",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.64,
+        "price": 0.63,
+        "read": 0.7,
+        "why": "Cleared in 9 of his last 11; lead passer; back-to-back holds this near the price",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910209",
+    "date": "2026-12-28",
+    "game": "GS@PHX",
+    "start": "2026-12-29T02:00Z",
+    "loggedAt": "2026-12-28T22:41:16.480Z",
+    "note": "Not placed. Warriors on a back-to-back without Curry (hyperextended knee, did not travel), Green, Horford, Melton, Moody, Butler; Porzingis not with the team. Suns favoured by 9.5, so a blowout could cut Booker's minutes.",
+    "legs": [
+      {
+        "player": "Devin Booker",
+        "market": "points",
+        "side": "over",
+        "line": 24.5,
+        "p": 0.73,
+        "price": 0.73,
+        "read": 0.72,
+        "why": "Cleared in 9 of his last 12; 26 or more in 7 straight; Brooks out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Brandin Podziemski",
+        "market": "threes",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.76,
+        "price": 0.73,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; lead guard with Curry out, took 11 threes last night",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Yaxel Lendeborg",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.76,
+        "price": 0.74,
+        "read": 0.79,
+        "why": "Cleared in 10 of his last 12; more of the ball without Curry and Green",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Yaxel Lendeborg",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.67,
+        "price": 0.65,
+        "read": 0.7,
+        "why": "Cleared in 9 of his last 12; Green and Horford both out",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910210",
+    "date": "2026-12-28",
+    "game": "MIN@DEN",
+    "start": "2026-12-29T03:30Z",
+    "loggedAt": "2026-12-28T22:41:16.523Z",
+    "note": "Not placed. Both teams on a back-to-back. Minnesota without Edwards, Kuminga, Hyland, Shannon. DeRozan is away from Denver (personal reasons, reported split), Hachimura doubtful.",
+    "legs": [
+      {
+        "player": "LaMelo Ball",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.76,
+        "why": "Cleared in 6 of his last 7; runs the offence with Edwards out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Nikola Jokic",
+        "market": "assists",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.71,
+        "price": 0.71,
+        "read": 0.72,
+        "why": "Cleared in 8 of his last 12; 10 or more in 4 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Rudy Gobert",
+        "market": "rebounds",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.68,
+        "price": 0.66,
+        "read": 0.72,
+        "why": "Cleared in 8 of his last 11; 10 or more in 5 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jamal Murray",
+        "market": "threes",
+        "side": "over",
+        "line": 2.5,
+        "p": 0.59,
+        "price": 0.58,
+        "read": 0.62,
+        "why": "Cleared in 7 of his last 11; heavy scoring load; 17 threes over his last 3",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]
