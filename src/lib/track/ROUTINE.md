@@ -11,6 +11,8 @@ Before every game, log what we think will hit. Nothing here is placed. The aim i
 5. **Pick every game that has not started** (`$T slate nfl` or `$T slate nba`). For each: injuries and inactives, game logs, opponent defence, spread and total, weather for outdoor NFL, and live Kalshi prices.
    - Log 4 legs per game that we would put on a 4-man. Log fewer when fewer are worth it, and say so in `note`. Never pad.
    - Touchdown legs are welcome in the NFL, as many as earn their place.
+   - Read each key player's own news, on and off the field: illness, a birth or death in the family, legal trouble or suspension, contract or trade talk, a former team, travel. Use only what the player, the team or a named reporter has made public, never rumour or guesses about someone's private life.
+   - Off-field news moves a pick only when it changes whether or how much someone plays. Otherwise put it in `note` and leave `p` alone, so we can see later whether it mattered.
    - `read` is your own chance before looking at the price. `p` is the one we stand behind: start from the price and move only for a stated reason, never more than 3 points above it. With no market, `p` tops out at 70%. `add` enforces both. `why` holds the numbers behind it.
    - `price` is the cost of our side (`yes_ask` for an over, `no_ask` for an under). Leave it out when there is no market.
    - Lower receiving overs for big underdogs and teams on a backup quarterback.
