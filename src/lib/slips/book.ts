@@ -30,8 +30,22 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
-    // Late 6-man: already a miss because McCaffrey was held out of the end zone (KC 20-9; SF had no TD).
-    // Jeanty 56, Bowers 99 and Kittle 27 (under 70) all hit. Tuten's two legs stay open until SNF JAX@DAL is final.
+    // Built at halftime (JAX 20-17) as full-game "reach" numbers; the user did not say it was placed. 3/5, and the 4-man
+    // without Lawrence went 2/4. Lamb stopped at 72 (65 at half); Meyers had 41 at half and no second-half target.
+    date: "2026-12-27",
+    title: "Kalshi halftime 5-man: JAX@DAL (full-game reach)",
+    result: "miss",
+    legs: [
+      { name: "J.K. Dobbins", market: "rushing yards", side: "over", line: 39.5, actual: 79, result: "hit", price: -178, lean: { sport: "nfl", p: 0.7 } },
+      { name: "CeeDee Lamb", market: "receiving yards", side: "over", line: 89.5, actual: 72, result: "miss", price: -317, lean: { sport: "nfl", p: 0.75 } },
+      { name: "Jakobi Meyers", market: "receiving yards", side: "over", line: 59.5, actual: 41, result: "miss", price: -108, lean: { sport: "nfl", p: 0.57 } },
+      { name: "Dak Prescott", market: "passing touchdowns", side: "over", line: 2.5, actual: 3, result: "hit", price: -213, lean: { sport: "nfl", p: 0.69 } },
+      { name: "Trevor Lawrence", market: "passing touchdowns", side: "over", line: 1.5, actual: 2, result: "hit", price: -194, lean: { sport: "nfl", p: 0.65 } },
+    ],
+  },
+  {
+    // 4/6. McCaffrey was held out of the end zone (KC 20-9; SF had no TD) and Tuten finished 5 yards short at 55 on 15
+    // carries while Dobbins ran 13 times for 79. Jeanty 56, Bowers 99, Kittle 27 (under 70) and Tuten's 18-yd TD hit.
     date: "2026-12-27",
     title: "Placed: Kalshi late 6-man (TEN@LV, SF@KC, JAX@DAL)",
     result: "miss",
@@ -40,8 +54,8 @@ export const BOOK: BookCard[] = [
       { name: "Brock Bowers", market: "receiving yards", side: "over", line: 59.5, actual: 99, result: "hit", price: -245, lean: { sport: "nfl", p: 0.74 } },
       { name: "Christian McCaffrey", market: "anytime touchdown", side: "over", line: 0.5, actual: 0, result: "miss", price: -163, lean: { sport: "nfl", p: 0.72 } },
       { name: "George Kittle", market: "receiving yards", side: "under", line: 69.5, actual: 27, result: "hit", price: -104, lean: { sport: "nfl", p: 0.75 } },
-      { name: "Bhayshul Tuten", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: -178, lean: { sport: "nfl", p: 0.7 } },
-      { name: "Bhayshul Tuten", market: "rushing yards", side: "over", line: 59.5, actual: null, result: "open", price: -150, lean: { sport: "nfl", p: 0.65 } },
+      { name: "Bhayshul Tuten", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", price: -178, lean: { sport: "nfl", p: 0.7 } },
+      { name: "Bhayshul Tuten", market: "rushing yards", side: "over", line: 59.5, actual: 55, result: "miss", price: -150, lean: { sport: "nfl", p: 0.65 } },
     ],
   },
   {

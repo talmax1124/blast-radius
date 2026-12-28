@@ -16,8 +16,8 @@
         "p": 0.65,
         "price": 0.63,
         "why": "Scored in 8 of 12; 20 and 21 carries the last two weeks",
-        "actual": null,
-        "result": "open"
+        "actual": 1,
+        "result": "hit"
       },
       {
         "player": "CeeDee Lamb",
@@ -27,8 +27,8 @@
         "p": 0.54,
         "price": 0.53,
         "why": "Scored in 8 of 14; Travis Hunter out",
-        "actual": null,
-        "result": "open"
+        "actual": 0,
+        "result": "miss"
       },
       {
         "player": "Bhayshul Tuten",
@@ -38,8 +38,8 @@
         "p": 0.66,
         "price": 0.63,
         "why": "Cleared in 9 of 12; Dallas allowed 208 and 190 rushing yards in its last two",
-        "actual": null,
-        "result": "open"
+        "actual": 55,
+        "result": "miss"
       },
       {
         "player": "Ryan Flournoy",
@@ -49,9 +49,10 @@
         "p": 0.72,
         "price": 0.66,
         "why": "Cleared in 12 of 13; Ferguson on injured reserve",
-        "actual": null,
-        "result": "open"
+        "actual": 0,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Flournoy 20+ was a bad read: the stated 72% leaned on a 12-of-13 log, above a 66c price, and he had 2 targets and no catches. Tuten 60+ missed by 5 yards because Dobbins took 13 carries to his 15, a split flagged beforehand but not priced in."
   }
 ]
