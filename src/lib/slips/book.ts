@@ -30,6 +30,18 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // About +730 at Kalshi prices at 6 PM ET, before inactives. St. Brown (ribs) was a game-time decision.
+    date: "2026-12-28",
+    title: "Placed: Kalshi MNF NYG@DET 4-man",
+    result: "open",
+    legs: [
+      { name: "Jahmyr Gibbs", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: -317, lean: { sport: "nfl", p: 0.77 } },
+      { name: "Isaiah Likely", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: 163, lean: { sport: "nfl", p: 0.4 } },
+      { name: "Malik Nabers", market: "receptions", side: "over", line: 4.5, actual: null, result: "open", price: -270, lean: { sport: "nfl", p: 0.74 } },
+      { name: "Jared Goff", market: "passing yards", side: "over", line: 249.5, actual: null, result: "open", price: -133, lean: { sport: "nfl", p: 0.58 } },
+    ],
+  },
+  {
     // Built at halftime (JAX 20-17) as full-game "reach" numbers; the user did not say it was placed. 3/5, and the 4-man
     // without Lawrence went 2/4. Lamb stopped at 72 (65 at half); Meyers had 41 at half and no second-half target.
     date: "2026-12-27",
