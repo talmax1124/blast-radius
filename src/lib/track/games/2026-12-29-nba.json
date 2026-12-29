@@ -293,5 +293,229 @@
         "result": "open"
       }
     ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910212",
+    "date": "2026-12-29",
+    "game": "ORL@CHA",
+    "start": "2026-12-30T00:00Z",
+    "loggedAt": "2026-12-29T22:48:59.407Z",
+    "note": "Not placed. Orlando without Banchero, Wagner, Bitadze and Isaac. Charlotte without Knueppel and White; Naz Reid back, Diabate probable. Low total (204.5).",
+    "legs": [
+      {
+        "player": "Desmond Bane",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.78,
+        "price": 0.76,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; first option with Banchero and Wagner out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Tristan da Silva",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.75,
+        "why": "Cleared in 10 of his last 12; 10 or more in 7 straight; starter minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Wendell Carter Jr.",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.75,
+        "price": 0.73,
+        "read": 0.79,
+        "why": "Cleared in 10 of his last 11; main big with Bitadze out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Anthony Black",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.68,
+        "why": "Cleared in 9 of his last 12; more ball handling; close to a coin flip above the price",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910217",
+    "date": "2026-12-29",
+    "game": "BKN@POR",
+    "start": "2026-12-30T03:00Z",
+    "loggedAt": "2026-12-29T22:48:59.476Z",
+    "note": "Not placed. Portland favoured by 9.5: blowout risk. Clingan questionable, Sharpe out, Lillard available after a calf listing.",
+    "legs": [
+      {
+        "player": "Deni Avdija",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.77,
+        "why": "Cleared in 11 of his last 12; 32 to 44 minutes; more boards if Clingan sits",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Toumani Camara",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.77,
+        "why": "Cleared in 11 of his last 12; 10 or more in 9 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jrue Holiday",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.67,
+        "price": 0.66,
+        "read": 0.69,
+        "why": "Cleared in 6 of his last 7; small sample since returning; Lillard could take shots",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Egor Demin",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.68,
+        "price": 0.66,
+        "read": 0.73,
+        "why": "Cleared in 10 of his last 11; bench minutes near 20",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910218",
+    "date": "2026-12-29",
+    "game": "PHI@SAC",
+    "start": "2026-12-30T03:00Z",
+    "loggedAt": "2026-12-29T22:48:59.514Z",
+    "note": "Not placed. Three legs only: Embiid and LeBron were questionable at log time, so nothing rides on them, and no fourth leg was worth it. Jaylen Brown and Keegan Murray out.",
+    "legs": [
+      {
+        "player": "VJ Edgecombe",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.69,
+        "price": 0.67,
+        "read": 0.7,
+        "why": "Cleared in 10 of his last 12; more creation with Brown out, more still if LeBron sits",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Darius Acuff Jr.",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.72,
+        "price": 0.71,
+        "read": 0.74,
+        "why": "Cleared in 10 of his last 12; lead scorer on heavy minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Zach LaVine",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.68,
+        "price": 0.68,
+        "read": 0.66,
+        "why": "Cleared in 5 of his last 7; 33 or more minutes in the last two",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910219",
+    "date": "2026-12-29",
+    "game": "HOU@LAL",
+    "start": "2026-12-30T03:30Z",
+    "loggedAt": "2026-12-29T22:48:59.562Z",
+    "note": "Not placed. Doncic and Eason questionable at log time, so no leg on either. Marcus Smart faces a former team (noted, not priced).",
+    "legs": [
+      {
+        "player": "Austin Reaves",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.76,
+        "price": 0.74,
+        "read": 0.82,
+        "why": "Cleared in 12 of his last 12; rises further if Doncic sits",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Walker Kessler",
+        "market": "rebounds",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.65,
+        "price": 0.63,
+        "read": 0.7,
+        "why": "Cleared in 10 of his last 12; 10 or more in 10 of 12",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Alperen Sengun",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.66,
+        "why": "Cleared in 8 of his last 11; 25 or more in 4 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Marcus Smart",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.77,
+        "price": 0.75,
+        "read": 0.83,
+        "why": "Cleared in 12 of his last 12; steady passing in bench minutes",
+        "actual": null,
+        "result": "open"
+      }
+    ]
   }
 ]
