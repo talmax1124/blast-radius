@@ -17,8 +17,8 @@
         "price": 0.71,
         "read": 0.76,
         "why": "Cleared in 9 of his last 11; main ball handler with Barnes and Leonard out",
-        "actual": null,
-        "result": "open"
+        "actual": 10,
+        "result": "hit"
       },
       {
         "player": "Collin Murray-Boyles",
@@ -29,8 +29,8 @@
         "price": 0.69,
         "read": 0.74,
         "why": "Cleared in 5 of his last 8; cleared in all 5 since Barnes went out and he moved into the lineup",
-        "actual": null,
-        "result": "open"
+        "actual": 13,
+        "result": "hit"
       },
       {
         "player": "Zion Williamson",
@@ -41,8 +41,8 @@
         "price": 0.65,
         "read": 0.67,
         "why": "Cleared in 8 of his last 11; no injury listing; first option every night",
-        "actual": null,
-        "result": "open"
+        "actual": 12,
+        "result": "miss"
       },
       {
         "player": "Michael Porter Jr.",
@@ -53,10 +53,11 @@
         "price": 0.6,
         "read": 0.65,
         "why": "Cleared in 6 of his last 8; 9 or more in each of his last 4",
-        "actual": null,
-        "result": "open"
+        "actual": 0,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Mostly bad luck: Porter had no rebounds in 25 minutes after 9 or more in four straight, and Zion took 6 shots and fouled out in a 13-point loss."
   },
   {
     "sport": "nba",
@@ -76,8 +77,8 @@
         "price": 0.69,
         "read": 0.78,
         "why": "Cleared in 10 of his last 11; steady volume from three, home and rested since Christmas",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "hit"
       },
       {
         "player": "Donovan Mitchell",
@@ -88,8 +89,8 @@
         "price": 0.65,
         "read": 0.72,
         "why": "Cleared in 10 of his last 12; 18 or more in 20 straight; back-to-back holds this near the price",
-        "actual": null,
-        "result": "open"
+        "actual": 24,
+        "result": "hit"
       },
       {
         "player": "Jayson Tatum",
@@ -100,8 +101,8 @@
         "price": 0.65,
         "read": 0.68,
         "why": "Cleared in 8 of his last 11; runs much of the offence",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "hit"
       },
       {
         "player": "James Harden",
@@ -112,10 +113,11 @@
         "price": 0.63,
         "read": 0.7,
         "why": "Cleared in 9 of his last 11; lead passer; back-to-back holds this near the price",
-        "actual": null,
-        "result": "open"
+        "actual": 4,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Bad luck: Harden played 36 minutes but finished with 4 assists and looked to score (24 points). The expected blowout did not come."
   },
   {
     "sport": "nba",
@@ -135,8 +137,8 @@
         "price": 0.73,
         "read": 0.72,
         "why": "Cleared in 9 of his last 12; 26 or more in 7 straight; Brooks out",
-        "actual": null,
-        "result": "open"
+        "actual": 32,
+        "result": "hit"
       },
       {
         "player": "Brandin Podziemski",
@@ -147,8 +149,8 @@
         "price": 0.73,
         "read": 0.82,
         "why": "Cleared in 11 of his last 12; lead guard with Curry out, took 11 threes last night",
-        "actual": null,
-        "result": "open"
+        "actual": 3,
+        "result": "hit"
       },
       {
         "player": "Yaxel Lendeborg",
@@ -159,8 +161,8 @@
         "price": 0.74,
         "read": 0.79,
         "why": "Cleared in 10 of his last 12; more of the ball without Curry and Green",
-        "actual": null,
-        "result": "open"
+        "actual": 4,
+        "result": "hit"
       },
       {
         "player": "Yaxel Lendeborg",
@@ -171,10 +173,11 @@
         "price": 0.65,
         "read": 0.7,
         "why": "Cleared in 9 of his last 12; Green and Horford both out",
-        "actual": null,
-        "result": "open"
+        "actual": 4,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Lendeborg had 4 rebounds in 32 minutes. Taking two legs on one player doubled the slip's need for him."
   },
   {
     "sport": "nba",
@@ -194,8 +197,8 @@
         "price": 0.72,
         "read": 0.76,
         "why": "Cleared in 6 of his last 7; runs the offence with Edwards out",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "hit"
       },
       {
         "player": "Nikola Jokic",
@@ -206,8 +209,8 @@
         "price": 0.71,
         "read": 0.72,
         "why": "Cleared in 8 of his last 12; 10 or more in 4 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "miss"
       },
       {
         "player": "Rudy Gobert",
@@ -218,8 +221,8 @@
         "price": 0.66,
         "read": 0.72,
         "why": "Cleared in 8 of his last 11; 10 or more in 5 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 20,
+        "result": "hit"
       },
       {
         "player": "Jamal Murray",
@@ -230,9 +233,10 @@
         "price": 0.58,
         "read": 0.62,
         "why": "Cleared in 7 of his last 11; heavy scoring load; 17 threes over his last 3",
-        "actual": null,
-        "result": "open"
+        "actual": 1,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Jokic took 26 shots and had 2 assists, and Murray went 1 of 5 from three, both on the second night of a back-to-back. Murray's threes were a coin-flip leg going in."
   }
 ]

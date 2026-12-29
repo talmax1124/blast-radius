@@ -1,0 +1,297 @@
+[
+  {
+    "sport": "nba",
+    "event": "401910211",
+    "date": "2026-12-29",
+    "game": "CHI@ATL",
+    "start": "2026-12-30T00:00Z",
+    "loggedAt": "2026-12-29T22:44:38.411Z",
+    "note": "Not placed. Atlanta without Jalen Johnson; McCollum and Kispert (personal reasons) are back. Jalen Smith out for Chicago, Claxton available.",
+    "legs": [
+      {
+        "player": "Tre Jones",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.67,
+        "price": 0.64,
+        "read": 0.74,
+        "why": "Cleared in 12 of his last 12; steady scoring in a 20 to 24 minute role",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Onyeka Okongwu",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.79,
+        "price": 0.77,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; passing out of a big frontcourt role with Johnson out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Matas Buzelis",
+        "market": "threes",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.6,
+        "price": 0.58,
+        "read": 0.64,
+        "why": "Cleared in 9 of his last 12; regular volume from three",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Dyson Daniels",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.83,
+        "price": 0.81,
+        "read": 0.86,
+        "why": "Cleared in 11 of his last 12; more rebounds available with Johnson out",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910213",
+    "date": "2026-12-29",
+    "game": "LAC@IND",
+    "start": "2026-12-30T00:00Z",
+    "loggedAt": "2026-12-29T22:44:38.524Z",
+    "note": "Not placed. Indiana favoured by 9.5, so late minutes could be cut. Haliburton out; Siakam back from a personal absence; Garland doubtful for LA. Zubac faces his former team (noted, not priced).",
+    "legs": [
+      {
+        "player": "Andrew Nembhard",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.81,
+        "price": 0.8,
+        "read": 0.8,
+        "why": "Cleared in 10 of his last 12; runs the offence with Haliburton out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Ivica Zubac",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.74,
+        "price": 0.74,
+        "read": 0.73,
+        "why": "Cleared in 9 of his last 12; regular starter minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Pascal Siakam",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.64,
+        "price": 0.64,
+        "read": 0.66,
+        "why": "Cleared in 8 of his last 11; first option; one game off may cost rhythm",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Aaron Nesmith",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.56,
+        "price": 0.54,
+        "read": 0.62,
+        "why": "Cleared in 8 of his last 11; 15 or more in 5 straight, missed the last game",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910214",
+    "date": "2026-12-29",
+    "game": "MIA@DAL",
+    "start": "2026-12-30T01:00Z",
+    "loggedAt": "2026-12-29T22:44:38.643Z",
+    "note": "Not placed. Dallas without Irving, Washington and Lively. Klay Thompson faces a former team (noted, not priced).",
+    "legs": [
+      {
+        "player": "Cooper Flagg",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.74,
+        "price": 0.71,
+        "read": 0.82,
+        "why": "Cleared in 12 of his last 12; plays 33 to 40 minutes; Washington and Lively out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Giannis Antetokounmpo",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.84,
+        "price": 0.82,
+        "read": 0.85,
+        "why": "Cleared in 10 of his last 11; first option",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Klay Thompson",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.74,
+        "why": "Cleared in 10 of his last 12; steady shot volume",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Bobby Portis",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.61,
+        "price": 0.59,
+        "read": 0.64,
+        "why": "Cleared in 10 of his last 12; minutes swing from 12 to 20",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910215",
+    "date": "2026-12-29",
+    "game": "SA@MEM",
+    "start": "2026-12-30T01:00Z",
+    "loggedAt": "2026-12-29T22:44:38.679Z",
+    "note": "Not placed. Wembanyama questionable at log time, so no leg depends on him; Kornet likely starts if he sits. Fox and Keldon Johnson out.",
+    "legs": [
+      {
+        "player": "Julian Champagnie",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.76,
+        "price": 0.74,
+        "read": 0.8,
+        "why": "Cleared in 11 of his last 12; over 30 minutes most nights",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Cedric Coward",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.67,
+        "price": 0.66,
+        "read": 0.69,
+        "why": "Cleared in 9 of his last 12; 15 or more in 5 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Stephon Castle",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.68,
+        "why": "Cleared in 9 of his last 12; more of the ball with Fox out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Isaiah Stewart",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.68,
+        "why": "Cleared in 11 of his last 12; bench minutes swing from 12 to 23",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910216",
+    "date": "2026-12-29",
+    "game": "MIL@OKC",
+    "start": "2026-12-30T01:00Z",
+    "loggedAt": "2026-12-29T22:44:38.718Z",
+    "note": "Not placed. Oklahoma City favoured by 12.5: blowout risk. Holmgren, Jalen Williams, Jaylin Williams and Wallace out. Milwaukee without Rollins, Kuzma, Jaquez and Turner.",
+    "legs": [
+      {
+        "player": "Jared McCain",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.78,
+        "why": "Cleared in 11 of his last 12; 15 or more in 5 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Aday Mara",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.77,
+        "why": "Cleared in 10 of his last 11; Holmgren and Jaylin Williams out; Hartenstein may return and take minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Kel'el Ware",
+        "market": "rebounds",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.78,
+        "price": 0.76,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; Turner out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Tyler Herro",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.67,
+        "price": 0.66,
+        "read": 0.68,
+        "why": "Cleared in 6 of his last 8; more ball handling with Rollins out",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]

@@ -16,8 +16,8 @@
         "p": 0.79,
         "price": 0.77,
         "why": "Scored in 12 of 13 games played; Detroit favoured by 7 at home. Kept near the price because touchdown streaks regress",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "hit"
       },
       {
         "player": "Jahmyr Gibbs",
@@ -27,8 +27,8 @@
         "p": 0.66,
         "price": 0.65,
         "why": "Cleared in 9 of 13; 26 carries for 133 last week; no back splitting his work when active. Pacheco back would be the risk",
-        "actual": null,
-        "result": "open"
+        "actual": 94,
+        "result": "hit"
       },
       {
         "player": "Jameson Williams",
@@ -38,8 +38,8 @@
         "p": 0.67,
         "price": 0.65,
         "why": "Cleared in 8 of 14, 7 of the last 9; both Giants starting corners out; St. Brown hurt",
-        "actual": null,
-        "result": "open"
+        "actual": 94,
+        "result": "hit"
       },
       {
         "player": "Jared Goff",
@@ -49,8 +49,8 @@
         "p": 0.59,
         "price": 0.57,
         "why": "Cleared in 10 of 14; indoors; Giants without Adebo and Banks. Held back by 167 last week and a run-heavy lead script",
-        "actual": null,
-        "result": "open"
+        "actual": 275,
+        "result": "hit"
       }
     ]
   }

@@ -30,16 +30,17 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // 4/5, missed only on Nabers: 3 catches on 8 targets as DET won 17-10. Gibbs 2 TDs, Likely 40-yd TD, LaPorta 3, Goff 275.
     // Without LaPorta, Kalshi quoted 6.28x with injury protection; he was added before inactives. St. Brown (ribs) was a game-time decision.
     date: "2026-12-28",
     title: "Placed: Kalshi MNF NYG@DET 5-man",
-    result: "open",
+    result: "miss",
     legs: [
-      { name: "Jahmyr Gibbs", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: -317, lean: { sport: "nfl", p: 0.77 } },
-      { name: "Isaiah Likely", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: 163, lean: { sport: "nfl", p: 0.4 } },
-      { name: "Malik Nabers", market: "receptions", side: "over", line: 4.5, actual: null, result: "open", price: -270, lean: { sport: "nfl", p: 0.74 } },
-      { name: "Jared Goff", market: "passing yards", side: "over", line: 249.5, actual: null, result: "open", price: -133, lean: { sport: "nfl", p: 0.58 } },
-      { name: "Sam LaPorta", market: "receptions", side: "over", line: 2.5, actual: null, result: "open", price: -285, lean: { sport: "nfl", p: 0.76 } },
+      { name: "Jahmyr Gibbs", market: "anytime touchdown", side: "over", line: 0.5, actual: 2, result: "hit", price: -317, lean: { sport: "nfl", p: 0.77 } },
+      { name: "Isaiah Likely", market: "anytime touchdown", side: "over", line: 0.5, actual: 1, result: "hit", price: 163, lean: { sport: "nfl", p: 0.4 } },
+      { name: "Malik Nabers", market: "receptions", side: "over", line: 4.5, actual: 3, result: "miss", price: -270, lean: { sport: "nfl", p: 0.74 } },
+      { name: "Jared Goff", market: "passing yards", side: "over", line: 249.5, actual: 275, result: "hit", price: -133, lean: { sport: "nfl", p: 0.58 } },
+      { name: "Sam LaPorta", market: "receptions", side: "over", line: 2.5, actual: 3, result: "hit", price: -285, lean: { sport: "nfl", p: 0.76 } },
     ],
   },
   {
