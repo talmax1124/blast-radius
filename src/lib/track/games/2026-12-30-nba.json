@@ -1,0 +1,356 @@
+[
+  {
+    "sport": "nba",
+    "event": "401910220",
+    "date": "2026-12-30",
+    "game": "NO@DET",
+    "start": "2026-12-31T00:00Z",
+    "loggedAt": "2026-12-30T22:40:12.866Z",
+    "note": "Not placed. Detroit favoured by 10.5: blowout risk. Cunningham and Collins out, Duren questionable. Pelicans without Porter and Bey (illness).",
+    "legs": [
+      {
+        "player": "Ausar Thompson",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.69,
+        "price": 0.67,
+        "read": 0.73,
+        "why": "Cleared in 10 of his last 12; more offence with Cunningham out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Duncan Robinson",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.76,
+        "why": "Cleared in 11 of his last 12; starter minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jeremiah Fears",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.69,
+        "price": 0.67,
+        "read": 0.69,
+        "why": "Cleared in 9 of his last 12; lead guard on 27 to 39 minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Derik Queen",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.85,
+        "price": 0.83,
+        "read": 0.88,
+        "why": "Cleared in 12 of his last 12; Porter and Bey out, so more boards",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910221",
+    "date": "2026-12-30",
+    "game": "WSH@TOR",
+    "start": "2026-12-31T00:30Z",
+    "loggedAt": "2026-12-30T22:40:12.958Z",
+    "note": "Not placed. Barnes out, Quickley questionable for Toronto. Washington without George, Riley and Champagnie; Anthony Davis is not with the team because of the reported trade to Golden State.",
+    "legs": [
+      {
+        "player": "Trae Young",
+        "market": "assists",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.68,
+        "why": "Cleared in 9 of his last 12; runs the offence; fewer finishers tonight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Collin Murray-Boyles",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.77,
+        "why": "Cleared in 6 of his last 8; 6 or more in 6 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Allen Graves",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.69,
+        "price": 0.68,
+        "read": 0.71,
+        "why": "Cleared in 9 of his last 12; 4 or more in 7 straight; bench minutes vary",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "AJ Dybantsa",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.84,
+        "price": 0.83,
+        "read": 0.86,
+        "why": "Cleared in 11 of his last 12; over 30 minutes every night",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910222",
+    "date": "2026-12-30",
+    "game": "BOS@CHI",
+    "start": "2026-12-31T01:00Z",
+    "loggedAt": "2026-12-30T22:40:13.005Z",
+    "note": "Not placed. Boston favoured by 12.5 and Chicago on a back-to-back: blowout risk. Boston has no main player listed out.",
+    "legs": [
+      {
+        "player": "Derrick White",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.8,
+        "price": 0.77,
+        "read": 0.84,
+        "why": "Cleared in 11 of his last 11; steady minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Tre Jones",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.62,
+        "price": 0.59,
+        "read": 0.7,
+        "why": "Cleared in 12 of his last 12; has cleared it again since last night's pick",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Matas Buzelis",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.77,
+        "price": 0.75,
+        "read": 0.79,
+        "why": "Cleared in 11 of his last 12; 17 shots last night",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Josh Giddey",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.74,
+        "price": 0.73,
+        "read": 0.76,
+        "why": "Cleared in 9 of his last 11; lead passer",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910224",
+    "date": "2026-12-30",
+    "game": "NY@UTAH",
+    "start": "2026-12-31T02:00Z",
+    "loggedAt": "2026-12-30T22:40:13.067Z",
+    "note": "Not placed. Utah without Peterson, Nurkic and Green. New York without McBride. Both rested since Sunday.",
+    "legs": [
+      {
+        "player": "Karl-Anthony Towns",
+        "market": "rebounds",
+        "side": "over",
+        "line": 11.5,
+        "p": 0.66,
+        "price": 0.64,
+        "read": 0.69,
+        "why": "Cleared in 8 of his last 11; Nurkic out; 33 to 38 minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Mikal Bridges",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.83,
+        "price": 0.81,
+        "read": 0.87,
+        "why": "Cleared in 12 of his last 12; 31 or more minutes every night",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Ace Bailey",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.77,
+        "price": 0.75,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; steady starter minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Keyonte George",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.75,
+        "price": 0.73,
+        "read": 0.76,
+        "why": "Cleared in 10 of his last 12; more shots with Peterson out",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910223",
+    "date": "2026-12-30",
+    "game": "PHI@PHX",
+    "start": "2026-12-31T02:00Z",
+    "loggedAt": "2026-12-30T22:40:13.122Z",
+    "note": "Not placed. Philadelphia on a back-to-back without Embiid and LeBron. Phoenix without Brooks.",
+    "legs": [
+      {
+        "player": "Devin Booker",
+        "market": "points",
+        "side": "over",
+        "line": 24.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.76,
+        "why": "Cleared in 10 of his last 12; 26 or more in 8 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Khaman Maluach",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.75,
+        "price": 0.73,
+        "read": 0.76,
+        "why": "Cleared in 10 of his last 12; Embiid out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jordan Goodwin",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.68,
+        "why": "Cleared in 9 of his last 12; bench minutes near 24",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "VJ Edgecombe",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.68,
+        "price": 0.67,
+        "read": 0.69,
+        "why": "Cleared in 10 of his last 12; more creation with LeBron out; tired legs",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910225",
+    "date": "2026-12-30",
+    "game": "HOU@GS",
+    "start": "2026-12-31T03:00Z",
+    "loggedAt": "2026-12-30T22:40:13.230Z",
+    "note": "Not placed. Golden State without Curry, and without Green, Moody and Porzingis after the reported Anthony Davis trade; Davis not expected yet. Houston on a back-to-back, Durant resting, Sengun and Eason questionable, so no leg on either.",
+    "legs": [
+      {
+        "player": "Yaxel Lendeborg",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.77,
+        "price": 0.74,
+        "read": 0.81,
+        "why": "Cleared in 11 of his last 12; more of the ball without Curry and Green",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Gui Santos",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.81,
+        "price": 0.79,
+        "read": 0.83,
+        "why": "Cleared in 11 of his last 12; bigger role, 8 assists last game",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Brandin Podziemski",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.64,
+        "price": 0.62,
+        "read": 0.65,
+        "why": "Cleared in 8 of his last 12; first scoring option without Curry",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jabari Smith Jr.",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.84,
+        "price": 0.84,
+        "read": 0.83,
+        "why": "Cleared in 9 of his last 11; more shots with Durant out",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]
