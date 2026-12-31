@@ -1,0 +1,238 @@
+[
+  {
+    "sport": "nba",
+    "event": "401910231",
+    "date": "2026-12-31",
+    "game": "BKN@SAC",
+    "start": "2026-12-31T23:00Z",
+    "loggedAt": "2026-12-31T22:35:45.782Z",
+    "note": "Not placed. Sacramento without Hunter, Vincent and Simmons; Keegan Murray available. Brooklyn favoured by 5.5.",
+    "legs": [
+      {
+        "player": "Day'Ron Sharpe",
+        "market": "rebounds",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.67,
+        "why": "Cleared in 9 of his last 11; 27 to 29 minutes most nights",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Julius Randle",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.69,
+        "price": 0.68,
+        "read": 0.71,
+        "why": "Cleared in 9 of his last 12; first or second option on 30 to 39 minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Trey Murphy III",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.64,
+        "price": 0.63,
+        "read": 0.66,
+        "why": "Cleared in 6 of his last 8; small sample since arriving; starter minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Darius Acuff Jr.",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.71,
+        "price": 0.71,
+        "read": 0.7,
+        "why": "Cleared in 9 of his last 12; lead scorer; more shots with Hunter and Vincent out, but 14 last game",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910232",
+    "date": "2026-12-31",
+    "game": "LAL@NO",
+    "start": "2027-01-01T01:00Z",
+    "loggedAt": "2026-12-31T22:42:52.297Z",
+    "note": "Not placed. Lakers favoured by 10.5: blowout risk. Zion out; Porter, Bey and Herbert Jones questionable. Kessler (illness) questionable, so no leg on him.",
+    "legs": [
+      {
+        "player": "Derik Queen",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.86,
+        "price": 0.85,
+        "read": 0.89,
+        "why": "Cleared in 12 of his last 12; Zion out, more boards still if Porter sits",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Quentin Grimes",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.62,
+        "price": 0.6,
+        "read": 0.65,
+        "why": "Cleared in 9 of his last 12; 18 or more in 3 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Luka Doncic",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.78,
+        "price": 0.77,
+        "read": 0.81,
+        "why": "Cleared in 6 of his last 7; played his normal minutes last game after a quad problem",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Austin Reaves",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.83,
+        "price": 0.81,
+        "read": 0.87,
+        "why": "Cleared in 12 of his last 12; cleared it every game, but the ball is shared with Doncic",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910233",
+    "date": "2026-12-31",
+    "game": "MIA@OKC",
+    "start": "2027-01-01T01:00Z",
+    "loggedAt": "2026-12-31T22:42:52.459Z",
+    "note": "Not placed. Oklahoma City without Holmgren, Jalen Williams, Mitchell and Wallace; line only 2.5. Hardaway questionable.",
+    "legs": [
+      {
+        "player": "Jared McCain",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.72,
+        "price": 0.69,
+        "read": 0.76,
+        "why": "Cleared in 11 of his last 12; 15 or more in 6 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Aday Mara",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.81,
+        "price": 0.79,
+        "read": 0.84,
+        "why": "Cleared in 11 of his last 12; Holmgren out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Klay Thompson",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.73,
+        "why": "Cleared in 10 of his last 12; steady shot volume",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Davion Mitchell",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.78,
+        "price": 0.77,
+        "read": 0.79,
+        "why": "Cleared in 9 of his last 11; starting point guard minutes",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910234",
+    "date": "2026-12-31",
+    "game": "NY@PHX",
+    "start": "2027-01-01T02:00Z",
+    "loggedAt": "2026-12-31T22:42:52.535Z",
+    "note": "Not placed. Both teams on a back-to-back. New York without Anunoby, McBride and Shamet; Brunson (neck) questionable, so no leg on him. Phoenix without Brooks.",
+    "legs": [
+      {
+        "player": "Devin Booker",
+        "market": "points",
+        "side": "over",
+        "line": 24.5,
+        "p": 0.7,
+        "price": 0.67,
+        "read": 0.74,
+        "why": "Cleared in 10 of his last 12; 26 or more in 9 straight; back-to-back is the risk",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Karl-Anthony Towns",
+        "market": "rebounds",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.83,
+        "price": 0.8,
+        "read": 0.87,
+        "why": "Cleared in 11 of his last 11; 35 or more minutes in the last five",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Miles Bridges",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.85,
+        "price": 0.84,
+        "read": 0.87,
+        "why": "Cleared in 11 of his last 12; heavy minutes",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Collin Gillespie",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.58,
+        "price": 0.56,
+        "read": 0.6,
+        "why": "Cleared in 5 of his last 7; small sample; three-point dependent",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]
