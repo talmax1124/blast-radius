@@ -17,8 +17,8 @@
         "price": 0.67,
         "read": 0.73,
         "why": "Cleared in 10 of his last 12; more offence with Cunningham out",
-        "actual": null,
-        "result": "open"
+        "actual": 10,
+        "result": "hit"
       },
       {
         "player": "Duncan Robinson",
@@ -29,8 +29,8 @@
         "price": 0.71,
         "read": 0.76,
         "why": "Cleared in 11 of his last 12; starter minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 0,
+        "result": "miss"
       },
       {
         "player": "Jeremiah Fears",
@@ -41,8 +41,8 @@
         "price": 0.67,
         "read": 0.69,
         "why": "Cleared in 9 of his last 12; lead guard on 27 to 39 minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 3,
+        "result": "miss"
       },
       {
         "player": "Derik Queen",
@@ -53,10 +53,11 @@
         "price": 0.83,
         "read": 0.88,
         "why": "Cleared in 12 of his last 12; Porter and Bey out, so more boards",
-        "actual": null,
-        "result": "open"
+        "actual": 10,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "Robinson had no assists in 26 minutes and Fears stopped at 3 in 30. Low assist lines miss more easily than their long streaks suggest."
   },
   {
     "sport": "nba",
@@ -76,8 +77,8 @@
         "price": 0.61,
         "read": 0.68,
         "why": "Cleared in 9 of his last 12; runs the offence; fewer finishers tonight",
-        "actual": null,
-        "result": "open"
+        "actual": 9,
+        "result": "hit"
       },
       {
         "player": "Collin Murray-Boyles",
@@ -88,8 +89,8 @@
         "price": 0.72,
         "read": 0.77,
         "why": "Cleared in 6 of his last 8; 6 or more in 6 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "hit"
       },
       {
         "player": "Allen Graves",
@@ -100,8 +101,8 @@
         "price": 0.68,
         "read": 0.71,
         "why": "Cleared in 9 of his last 12; 4 or more in 7 straight; bench minutes vary",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "miss"
       },
       {
         "player": "AJ Dybantsa",
@@ -112,10 +113,11 @@
         "price": 0.83,
         "read": 0.86,
         "why": "Cleared in 11 of his last 12; over 30 minutes every night",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "Graves had 2 rebounds in 25 minutes; the minutes were there, so mostly bad luck."
   },
   {
     "sport": "nba",
@@ -135,8 +137,8 @@
         "price": 0.77,
         "read": 0.84,
         "why": "Cleared in 11 of his last 11; steady minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 5,
+        "result": "miss"
       },
       {
         "player": "Tre Jones",
@@ -147,8 +149,8 @@
         "price": 0.59,
         "read": 0.7,
         "why": "Cleared in 12 of his last 12; has cleared it again since last night's pick",
-        "actual": null,
-        "result": "open"
+        "actual": 13,
+        "result": "hit"
       },
       {
         "player": "Matas Buzelis",
@@ -159,8 +161,8 @@
         "price": 0.75,
         "read": 0.79,
         "why": "Cleared in 11 of his last 12; 17 shots last night",
-        "actual": null,
-        "result": "open"
+        "actual": 16,
+        "result": "hit"
       },
       {
         "player": "Josh Giddey",
@@ -171,10 +173,11 @@
         "price": 0.73,
         "read": 0.76,
         "why": "Cleared in 9 of his last 11; lead passer",
-        "actual": null,
-        "result": "open"
+        "actual": 6,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "Bad luck: Derrick White was 2 of 12 in 28 minutes."
   },
   {
     "sport": "nba",
@@ -194,8 +197,8 @@
         "price": 0.64,
         "read": 0.69,
         "why": "Cleared in 8 of his last 11; Nurkic out; 33 to 38 minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 13,
+        "result": "hit"
       },
       {
         "player": "Mikal Bridges",
@@ -206,8 +209,8 @@
         "price": 0.81,
         "read": 0.87,
         "why": "Cleared in 12 of his last 12; 31 or more minutes every night",
-        "actual": null,
-        "result": "open"
+        "actual": 0,
+        "result": "miss"
       },
       {
         "player": "Ace Bailey",
@@ -218,8 +221,8 @@
         "price": 0.75,
         "read": 0.82,
         "why": "Cleared in 11 of his last 12; steady starter minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 12,
+        "result": "hit"
       },
       {
         "player": "Keyonte George",
@@ -230,10 +233,11 @@
         "price": 0.73,
         "read": 0.76,
         "why": "Cleared in 10 of his last 12; more shots with Peterson out",
-        "actual": null,
-        "result": "open"
+        "actual": 19,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "Bridges had no assists in 33 minutes after 2 or more in 12 straight: the second long assist streak to break this week."
   },
   {
     "sport": "nba",
@@ -253,8 +257,8 @@
         "price": 0.72,
         "read": 0.76,
         "why": "Cleared in 10 of his last 12; 26 or more in 8 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 36,
+        "result": "hit"
       },
       {
         "player": "Khaman Maluach",
@@ -265,8 +269,8 @@
         "price": 0.73,
         "read": 0.76,
         "why": "Cleared in 10 of his last 12; Embiid out",
-        "actual": null,
-        "result": "open"
+        "actual": 8,
+        "result": "hit"
       },
       {
         "player": "Jordan Goodwin",
@@ -277,8 +281,8 @@
         "price": 0.65,
         "read": 0.68,
         "why": "Cleared in 9 of his last 12; bench minutes near 24",
-        "actual": null,
-        "result": "open"
+        "actual": 1,
+        "result": "miss"
       },
       {
         "player": "VJ Edgecombe",
@@ -289,10 +293,11 @@
         "price": 0.67,
         "read": 0.69,
         "why": "Cleared in 10 of his last 12; more creation with LeBron out; tired legs",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Two assist legs missed: Goodwin had 1 and Edgecombe 2 in 28 minutes. Stacking small assist lines on role players is a weak build."
   },
   {
     "sport": "nba",
@@ -312,8 +317,8 @@
         "price": 0.74,
         "read": 0.81,
         "why": "Cleared in 11 of his last 12; more of the ball without Curry and Green",
-        "actual": null,
-        "result": "open"
+        "actual": 2,
+        "result": "miss"
       },
       {
         "player": "Gui Santos",
@@ -324,8 +329,8 @@
         "price": 0.79,
         "read": 0.83,
         "why": "Cleared in 11 of his last 12; bigger role, 8 assists last game",
-        "actual": null,
-        "result": "open"
+        "actual": 3,
+        "result": "hit"
       },
       {
         "player": "Brandin Podziemski",
@@ -336,8 +341,8 @@
         "price": 0.62,
         "read": 0.65,
         "why": "Cleared in 8 of his last 12; first scoring option without Curry",
-        "actual": null,
-        "result": "open"
+        "actual": 26,
+        "result": "hit"
       },
       {
         "player": "Jabari Smith Jr.",
@@ -348,9 +353,10 @@
         "price": 0.84,
         "read": 0.83,
         "why": "Cleared in 9 of his last 11; more shots with Durant out",
-        "actual": null,
-        "result": "open"
+        "actual": 28,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "Lendeborg had 2 assists in 36 minutes and scored instead (19 points). Podziemski ran more of the offence."
   }
 ]

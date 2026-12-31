@@ -1,0 +1,61 @@
+[
+  {
+    "sport": "nfl",
+    "event": "401873156",
+    "date": "2026-12-31",
+    "game": "BAL@CIN",
+    "start": "2027-01-01T01:15Z",
+    "loggedAt": "2026-12-31T16:39:09.030Z",
+    "note": "Not placed. About +515 at Kalshi prices. Cincinnati favoured by 10.5 and clinches the AFC North with a win; dry, 33F, 2 mph wind. Baltimore, eliminated, is without Humphrey, Awuzie, Hamilton and Stanley. Bateman is on the Commissioner Exempt List (legal case), Jackson is shut down, Brissett starts. If the lead is big, Burrow (ribs) could sit late.",
+    "legs": [
+      {
+        "player": "Zay Flowers",
+        "market": "receptions",
+        "side": "over",
+        "line": 4.5,
+        "p": 0.71,
+        "price": 0.69,
+        "read": 0.75,
+        "why": "5 or more catches in 11 of 14; top target with Bateman out, and Baltimore should be throwing from behind. Shaded because the underdog's receiver can be hurt by a rout",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Justice Hill",
+        "market": "receptions",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.8,
+        "price": 0.78,
+        "read": 0.82,
+        "why": "2 or more catches in 12 of 14; the passing-down back when trailing",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Ja'Marr Chase",
+        "market": "anytime touchdown",
+        "side": "over",
+        "line": 0.5,
+        "p": 0.6,
+        "price": 0.59,
+        "read": 0.6,
+        "why": "Scored in 8 of 15, and in the last two; Baltimore's top two corners and Hamilton out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Tee Higgins",
+        "market": "anytime touchdown",
+        "side": "over",
+        "line": 0.5,
+        "p": 0.53,
+        "price": 0.51,
+        "read": 0.56,
+        "why": "Scored in 7 of 13, and in the last two; same depleted secondary",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]
