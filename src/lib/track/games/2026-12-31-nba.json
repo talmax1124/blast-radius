@@ -17,8 +17,8 @@
         "price": 0.61,
         "read": 0.67,
         "why": "Cleared in 9 of his last 11; 27 to 29 minutes most nights",
-        "actual": null,
-        "result": "open"
+        "actual": 9,
+        "result": "hit"
       },
       {
         "player": "Julius Randle",
@@ -29,8 +29,8 @@
         "price": 0.68,
         "read": 0.71,
         "why": "Cleared in 9 of his last 12; first or second option on 30 to 39 minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 19,
+        "result": "miss"
       },
       {
         "player": "Trey Murphy III",
@@ -41,8 +41,8 @@
         "price": 0.63,
         "read": 0.66,
         "why": "Cleared in 6 of his last 8; small sample since arriving; starter minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 4,
+        "result": "hit"
       },
       {
         "player": "Darius Acuff Jr.",
@@ -53,10 +53,11 @@
         "price": 0.71,
         "read": 0.7,
         "why": "Cleared in 9 of his last 12; lead scorer; more shots with Hunter and Vincent out, but 14 last game",
-        "actual": null,
-        "result": "open"
+        "actual": 25,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "One point short: Randle had 19. The read was fine."
   },
   {
     "sport": "nba",
@@ -76,8 +77,8 @@
         "price": 0.85,
         "read": 0.89,
         "why": "Cleared in 12 of his last 12; Zion out, more boards still if Porter sits",
-        "actual": null,
-        "result": "open"
+        "actual": 10,
+        "result": "hit"
       },
       {
         "player": "Quentin Grimes",
@@ -88,8 +89,8 @@
         "price": 0.6,
         "read": 0.65,
         "why": "Cleared in 9 of his last 12; 18 or more in 3 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 12,
+        "result": "hit"
       },
       {
         "player": "Luka Doncic",
@@ -100,8 +101,8 @@
         "price": 0.77,
         "read": 0.81,
         "why": "Cleared in 6 of his last 7; played his normal minutes last game after a quad problem",
-        "actual": null,
-        "result": "open"
+        "actual": 11,
+        "result": "hit"
       },
       {
         "player": "Austin Reaves",
@@ -112,8 +113,8 @@
         "price": 0.81,
         "read": 0.87,
         "why": "Cleared in 12 of his last 12; cleared it every game, but the ball is shared with Doncic",
-        "actual": null,
-        "result": "open"
+        "actual": 8,
+        "result": "hit"
       }
     ]
   },
@@ -135,8 +136,8 @@
         "price": 0.69,
         "read": 0.76,
         "why": "Cleared in 11 of his last 12; 15 or more in 6 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 24,
+        "result": "hit"
       },
       {
         "player": "Aday Mara",
@@ -147,8 +148,8 @@
         "price": 0.79,
         "read": 0.84,
         "why": "Cleared in 11 of his last 12; Holmgren out",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "hit"
       },
       {
         "player": "Klay Thompson",
@@ -159,8 +160,8 @@
         "price": 0.7,
         "read": 0.73,
         "why": "Cleared in 10 of his last 12; steady shot volume",
-        "actual": null,
-        "result": "open"
+        "actual": 9,
+        "result": "miss"
       },
       {
         "player": "Davion Mitchell",
@@ -171,10 +172,11 @@
         "price": 0.77,
         "read": 0.79,
         "why": "Cleared in 9 of his last 11; starting point guard minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "One point short: Klay Thompson had 9. The read was fine."
   },
   {
     "sport": "nba",
@@ -194,8 +196,8 @@
         "price": 0.67,
         "read": 0.74,
         "why": "Cleared in 10 of his last 12; 26 or more in 9 straight; back-to-back is the risk",
-        "actual": null,
-        "result": "open"
+        "actual": 37,
+        "result": "hit"
       },
       {
         "player": "Karl-Anthony Towns",
@@ -206,8 +208,8 @@
         "price": 0.8,
         "read": 0.87,
         "why": "Cleared in 11 of his last 11; 35 or more minutes in the last five",
-        "actual": null,
-        "result": "open"
+        "actual": 20,
+        "result": "hit"
       },
       {
         "player": "Miles Bridges",
@@ -218,8 +220,8 @@
         "price": 0.84,
         "read": 0.87,
         "why": "Cleared in 11 of his last 12; heavy minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 5,
+        "result": "hit"
       },
       {
         "player": "Collin Gillespie",
@@ -230,9 +232,10 @@
         "price": 0.56,
         "read": 0.6,
         "why": "Cleared in 5 of his last 7; small sample; three-point dependent",
-        "actual": null,
-        "result": "open"
+        "actual": 8,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Gillespie had 8 and needed 10. It was the leg flagged as a small sample and the lowest chance on the slip."
   }
 ]

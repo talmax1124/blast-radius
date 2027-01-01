@@ -1,0 +1,285 @@
+[
+  {
+    "sport": "nba",
+    "event": "401910236",
+    "date": "2027-01-01",
+    "game": "ORL@DET",
+    "start": "2027-01-02T00:30Z",
+    "loggedAt": "2027-01-01T22:42:53.720Z",
+    "note": "Not placed. Orlando without Banchero, Wagner, Bitadze and Isaac; Detroit without Cunningham and Collins. Detroit favoured by 6.5.",
+    "legs": [
+      {
+        "player": "Ausar Thompson",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.77,
+        "why": "Cleared in 10 of his last 12; Collins out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Duncan Robinson",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.78,
+        "why": "Cleared in 11 of his last 12; steady starter shots with Cunningham out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Desmond Bane",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.77,
+        "why": "Cleared in 10 of his last 12; first option; 3 points two games ago shows the floor",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Daniss Jenkins",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.77,
+        "why": "Cleared in 10 of his last 12; lead guard with Cunningham out",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910237",
+    "date": "2027-01-01",
+    "game": "LAC@TOR",
+    "start": "2027-01-02T00:30Z",
+    "loggedAt": "2027-01-01T22:42:53.800Z",
+    "note": "Not placed. Three legs only; nothing else was worth it. Garland out for the Clippers, Barnes out for Toronto, Poeltl and Quickley questionable.",
+    "legs": [
+      {
+        "player": "Collin Murray-Boyles",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.77,
+        "why": "Cleared in 7 of his last 9; 6 or more in 7 straight; more if Poeltl sits",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Aaron Gordon",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.83,
+        "price": 0.81,
+        "read": 0.84,
+        "why": "Cleared in 6 of his last 6; only six games in the log",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Max Strus",
+        "market": "points",
+        "side": "over",
+        "line": 4.5,
+        "p": 0.8,
+        "price": 0.79,
+        "read": 0.8,
+        "why": "Cleared in 10 of his last 12; 20 or more minutes every night",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910238",
+    "date": "2027-01-01",
+    "game": "PHI@MIL",
+    "start": "2027-01-02T01:00Z",
+    "loggedAt": "2027-01-01T22:42:53.839Z",
+    "note": "Not placed. Philadelphia favoured by 11.5: blowout risk. Embiid and LeBron not on the report. Edgecombe questionable, Rollins questionable, Turner and Kuzma out.",
+    "legs": [
+      {
+        "player": "Kel'el Ware",
+        "market": "rebounds",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.79,
+        "price": 0.77,
+        "read": 0.83,
+        "why": "Cleared in 11 of his last 12; Turner out; 10 or more in 4 straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Joel Embiid",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.83,
+        "price": 0.82,
+        "read": 0.84,
+        "why": "Cleared in 6 of his last 7; back after a game off; minutes could be managed",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "LeBron James",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.64,
+        "price": 0.62,
+        "read": 0.66,
+        "why": "Cleared in 6 of his last 8; back after a game off; minutes could be managed",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Tyler Herro",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.69,
+        "price": 0.68,
+        "read": 0.7,
+        "why": "Cleared in 6 of his last 8; fewer if Rollins plays",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910239",
+    "date": "2027-01-01",
+    "game": "DAL@HOU",
+    "start": "2027-01-02T01:30Z",
+    "loggedAt": "2027-01-01T22:42:53.889Z",
+    "note": "Not placed. Houston favoured by 13.5: blowout risk. Flagg, Gafford and Martin doubtful; Irving, Washington and Lively out. Durant back from rest.",
+    "legs": [
+      {
+        "player": "Alperen Sengun",
+        "market": "rebounds",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.68,
+        "price": 0.66,
+        "read": 0.73,
+        "why": "Cleared in 9 of his last 11; Gafford and Lively may both be out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Kevin Durant",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.84,
+        "price": 0.83,
+        "read": 0.87,
+        "why": "Cleared in 11 of his last 11; 15 or more in all 11; rested last game",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Amen Thompson",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.85,
+        "price": 0.85,
+        "read": 0.87,
+        "why": "Cleared in 11 of his last 12; 30 or more minutes in six straight",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jabari Smith Jr.",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.79,
+        "price": 0.78,
+        "read": 0.78,
+        "why": "Cleared in 9 of his last 11; starter minutes",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910240",
+    "date": "2027-01-01",
+    "game": "BOS@UTAH",
+    "start": "2027-01-02T02:30Z",
+    "loggedAt": "2027-01-01T22:42:53.931Z",
+    "note": "Not placed. Boston rests Tatum and Mitchell Robinson. Utah without Bailey, Peterson, Nurkic and Hayes.",
+    "legs": [
+      {
+        "player": "Keyonte George",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.76,
+        "price": 0.74,
+        "read": 0.8,
+        "why": "Cleared in 10 of his last 12; more shots with Bailey and Peterson out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Baylor Scheierman",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.78,
+        "price": 0.76,
+        "read": 0.81,
+        "why": "Cleared in 10 of his last 11; more minutes likely with Tatum out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Neemias Queta",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.74,
+        "why": "Cleared in 7 of his last 10; Robinson out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Paul George",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.67,
+        "why": "Cleared in 6 of his last 10; first option without Tatum",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]

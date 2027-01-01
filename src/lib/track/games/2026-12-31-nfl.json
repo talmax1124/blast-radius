@@ -17,8 +17,8 @@
         "price": 0.69,
         "read": 0.75,
         "why": "5 or more catches in 11 of 14; top target with Bateman out, and Baltimore should be throwing from behind. Shaded because the underdog's receiver can be hurt by a rout",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "hit"
       },
       {
         "player": "Justice Hill",
@@ -29,8 +29,8 @@
         "price": 0.78,
         "read": 0.82,
         "why": "2 or more catches in 12 of 14; the passing-down back when trailing",
-        "actual": null,
-        "result": "open"
+        "actual": 6,
+        "result": "hit"
       },
       {
         "player": "Ja'Marr Chase",
@@ -41,8 +41,8 @@
         "price": 0.59,
         "read": 0.6,
         "why": "Scored in 8 of 15, and in the last two; Baltimore's top two corners and Hamilton out",
-        "actual": null,
-        "result": "open"
+        "actual": 3,
+        "result": "hit"
       },
       {
         "player": "Tee Higgins",
@@ -53,9 +53,10 @@
         "price": 0.51,
         "read": 0.56,
         "why": "Scored in 7 of 13, and in the last two; same depleted secondary",
-        "actual": null,
-        "result": "open"
+        "actual": 0,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Chase caught Burrow's first three touchdowns and Iosivas the fourth, so Higgins missed. Two receivers on one team compete for the same touchdowns; the Ravens' catch volume read was right."
   }
 ]
