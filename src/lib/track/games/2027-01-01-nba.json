@@ -17,8 +17,8 @@
         "price": 0.72,
         "read": 0.77,
         "why": "Cleared in 10 of his last 12; Collins out",
-        "actual": null,
-        "result": "open"
+        "actual": 10,
+        "result": "hit"
       },
       {
         "player": "Duncan Robinson",
@@ -29,8 +29,8 @@
         "price": 0.72,
         "read": 0.78,
         "why": "Cleared in 11 of his last 12; steady starter shots with Cunningham out",
-        "actual": null,
-        "result": "open"
+        "actual": 10,
+        "result": "hit"
       },
       {
         "player": "Desmond Bane",
@@ -41,8 +41,8 @@
         "price": 0.72,
         "read": 0.77,
         "why": "Cleared in 10 of his last 12; first option; 3 points two games ago shows the floor",
-        "actual": null,
-        "result": "open"
+        "actual": 20,
+        "result": "hit"
       },
       {
         "player": "Daniss Jenkins",
@@ -53,10 +53,11 @@
         "price": 0.72,
         "read": 0.77,
         "why": "Cleared in 10 of his last 12; lead guard with Cunningham out",
-        "actual": null,
-        "result": "open"
+        "actual": 3,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Jenkins had 3 assists in 34 minutes but scored 25. A lead guard who is scoring well passes less."
   },
   {
     "sport": "nba",
@@ -76,8 +77,8 @@
         "price": 0.71,
         "read": 0.77,
         "why": "Cleared in 7 of his last 9; 6 or more in 7 straight; more if Poeltl sits",
-        "actual": null,
-        "result": "open"
+        "actual": 5,
+        "result": "miss"
       },
       {
         "player": "Aaron Gordon",
@@ -88,8 +89,8 @@
         "price": 0.81,
         "read": 0.84,
         "why": "Cleared in 6 of his last 6; only six games in the log",
-        "actual": null,
-        "result": "open"
+        "actual": 9,
+        "result": "hit"
       },
       {
         "player": "Max Strus",
@@ -100,10 +101,11 @@
         "price": 0.79,
         "read": 0.8,
         "why": "Cleared in 10 of his last 12; 20 or more minutes every night",
-        "actual": null,
-        "result": "open"
+        "actual": 9,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "One short: Murray-Boyles had 5 rebounds in 29 minutes and scored 28."
   },
   {
     "sport": "nba",
@@ -123,8 +125,8 @@
         "price": 0.77,
         "read": 0.83,
         "why": "Cleared in 11 of his last 12; Turner out; 10 or more in 4 straight",
-        "actual": null,
-        "result": "open"
+        "actual": 11,
+        "result": "hit"
       },
       {
         "player": "Joel Embiid",
@@ -135,8 +137,8 @@
         "price": 0.82,
         "read": 0.84,
         "why": "Cleared in 6 of his last 7; back after a game off; minutes could be managed",
-        "actual": null,
-        "result": "open"
+        "actual": 8,
+        "result": "hit"
       },
       {
         "player": "LeBron James",
@@ -147,8 +149,8 @@
         "price": 0.62,
         "read": 0.66,
         "why": "Cleared in 6 of his last 8; back after a game off; minutes could be managed",
-        "actual": null,
-        "result": "open"
+        "actual": 17,
+        "result": "hit"
       },
       {
         "player": "Tyler Herro",
@@ -159,10 +161,11 @@
         "price": 0.68,
         "read": 0.7,
         "why": "Cleared in 6 of his last 8; fewer if Rollins plays",
-        "actual": null,
-        "result": "open"
+        "actual": 1,
+        "result": "miss"
       }
-    ]
+    ],
+    "lesson": "Herro scored 35 on 19 shots and had 1 assist. Same pattern as Jenkins and Lendeborg: a main scorer's assist line is fragile on a hot shooting night."
   },
   {
     "sport": "nba",
@@ -182,8 +185,8 @@
         "price": 0.66,
         "read": 0.73,
         "why": "Cleared in 9 of his last 11; Gafford and Lively may both be out",
-        "actual": null,
-        "result": "open"
+        "actual": 7,
+        "result": "miss"
       },
       {
         "player": "Kevin Durant",
@@ -194,8 +197,8 @@
         "price": 0.83,
         "read": 0.87,
         "why": "Cleared in 11 of his last 11; 15 or more in all 11; rested last game",
-        "actual": null,
-        "result": "open"
+        "actual": 18,
+        "result": "hit"
       },
       {
         "player": "Amen Thompson",
@@ -206,8 +209,8 @@
         "price": 0.85,
         "read": 0.87,
         "why": "Cleared in 11 of his last 12; 30 or more minutes in six straight",
-        "actual": null,
-        "result": "open"
+        "actual": 16,
+        "result": "hit"
       },
       {
         "player": "Jabari Smith Jr.",
@@ -218,10 +221,11 @@
         "price": 0.78,
         "read": 0.78,
         "why": "Cleared in 9 of his last 11; starter minutes",
-        "actual": null,
-        "result": "open"
+        "actual": 18,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "One short: Sengun had 7 rebounds in 34 minutes. Houston lost as a 13.5-point favourite, so the blowout risk never came up."
   },
   {
     "sport": "nba",
@@ -241,8 +245,8 @@
         "price": 0.74,
         "read": 0.8,
         "why": "Cleared in 10 of his last 12; more shots with Bailey and Peterson out",
-        "actual": null,
-        "result": "open"
+        "actual": 14,
+        "result": "miss"
       },
       {
         "player": "Baylor Scheierman",
@@ -253,8 +257,8 @@
         "price": 0.76,
         "read": 0.81,
         "why": "Cleared in 10 of his last 11; more minutes likely with Tatum out",
-        "actual": null,
-        "result": "open"
+        "actual": 5,
+        "result": "hit"
       },
       {
         "player": "Neemias Queta",
@@ -265,8 +269,8 @@
         "price": 0.71,
         "read": 0.74,
         "why": "Cleared in 7 of his last 10; Robinson out",
-        "actual": null,
-        "result": "open"
+        "actual": 4,
+        "result": "miss"
       },
       {
         "player": "Paul George",
@@ -277,9 +281,10 @@
         "price": 0.65,
         "read": 0.67,
         "why": "Cleared in 6 of his last 10; first option without Tatum",
-        "actual": null,
-        "result": "open"
+        "actual": 33,
+        "result": "hit"
       }
-    ]
+    ],
+    "lesson": "George was one point short at 14. Queta played 19 minutes with 4 fouls; centres in foul trouble are a risk for points legs."
   }
 ]
