@@ -30,6 +30,19 @@ export type BookCard = {
 
 export const BOOK: BookCard[] = [
   {
+    // Hard Rock quoted +638 and the user boosted it to about Kalshi's 9.13x (+813). Only Tuten's leg price is Hard Rock's;
+    // the others are DraftKings (Croskey-Merritt) and Kalshi. Placed before inactives.
+    date: "2027-01-02",
+    title: "Placed: Hard Rock WSH@JAX 4-man (boosted to about +813)",
+    result: "open",
+    legs: [
+      { name: "Bhayshul Tuten", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: -145, lean: { sport: "nfl", p: 0.54 } },
+      { name: "Jacory Croskey-Merritt", market: "anytime touchdown", side: "over", line: 0.5, actual: null, result: "open", price: 130, lean: { sport: "nfl", p: 0.43 } },
+      { name: "J.K. Dobbins", market: "rushing yards", side: "over", line: 29.5, actual: null, result: "open", price: -178, lean: { sport: "nfl", p: 0.65 } },
+      { name: "Jakobi Meyers", market: "receiving yards", side: "over", line: 29.5, actual: null, result: "open", price: -245, lean: { sport: "nfl", p: 0.72 } },
+    ],
+  },
+  {
     // 4/5, missed only on Nabers: 3 catches on 8 targets as DET won 17-10. Gibbs 2 TDs, Likely 40-yd TD, LaPorta 3, Goff 275.
     // Without LaPorta, Kalshi quoted 6.28x with injury protection; he was added before inactives. St. Brown (ribs) was a game-time decision.
     date: "2026-12-28",
