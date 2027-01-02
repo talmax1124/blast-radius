@@ -1,0 +1,120 @@
+[
+  {
+    "sport": "nfl",
+    "event": "401873160",
+    "date": "2027-01-02",
+    "game": "WSH@JAX",
+    "start": "2027-01-02T21:30Z",
+    "loggedAt": "2027-01-02T16:41:32.256Z",
+    "note": "Not placed. About +385 at Kalshi prices. Brian Thomas Jr. and Milum out for Jacksonville, Hunter questionable but expected to play. Washington without both starting safeties; Diggs (illness) questionable, so no leg on him. Dry, 66F.",
+    "legs": [
+      {
+        "player": "Bhayshul Tuten",
+        "market": "anytime touchdown",
+        "side": "over",
+        "line": 0.5,
+        "p": 0.54,
+        "price": 0.52,
+        "read": 0.57,
+        "why": "Scored in 9 of 13; still the lead back at 15 to 21 carries",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "J.K. Dobbins",
+        "market": "rushing yards",
+        "side": "over",
+        "line": 29.5,
+        "p": 0.68,
+        "price": 0.65,
+        "read": 0.73,
+        "why": "47, 53 and 79 in his three games on 9 to 14 carries; the split that hurt Tuten's yardage helps here",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Brenton Strange",
+        "market": "receptions",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.83,
+        "price": 0.82,
+        "read": 0.84,
+        "why": "2 or more in 13 of 14; Thomas out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Jacory Croskey-Merritt",
+        "market": "rushing yards",
+        "side": "over",
+        "line": 29.5,
+        "p": 0.74,
+        "price": 0.74,
+        "read": 0.74,
+        "why": "Cleared in 9 of 11 on 12 to 23 carries lately; held at the price because Jacksonville allows 85 a game on the ground",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  },
+  {
+    "sport": "nfl",
+    "event": "401873158",
+    "date": "2027-01-02",
+    "game": "KC@LAC",
+    "start": "2027-01-03T01:00Z",
+    "loggedAt": "2027-01-02T16:41:32.341Z",
+    "note": "Not placed. About +375 at Kalshi prices. Worthy, Canady and Butker out for Kansas City; Chargers (3-12) without Henley and World. Mahomes practised fully. Two legs on Walker, so the slip leans on him.",
+    "legs": [
+      {
+        "player": "Kenneth Walker III",
+        "market": "anytime touchdown",
+        "side": "over",
+        "line": 0.5,
+        "p": 0.69,
+        "price": 0.67,
+        "read": 0.7,
+        "why": "Scored in 8 of 12, 4 of the last 5; the Chargers allow 1.3 rushing touchdowns a game",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Kenneth Walker III",
+        "market": "rushing yards",
+        "side": "over",
+        "line": 59.5,
+        "p": 0.78,
+        "price": 0.76,
+        "read": 0.8,
+        "why": "Cleared in 10 of 12; 18 to 25 carries; the Chargers allow 120 a game",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Travis Kelce",
+        "market": "receiving yards",
+        "side": "over",
+        "line": 49.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.67,
+        "why": "Cleared in 11 of 15; 7 to 10 targets in each of the last five, Worthy out",
+        "actual": null,
+        "result": "open"
+      },
+      {
+        "player": "Omarion Hampton",
+        "market": "rushing yards",
+        "side": "over",
+        "line": 39.5,
+        "p": 0.69,
+        "price": 0.68,
+        "read": 0.72,
+        "why": "Cleared in 12 of 15 and 8 straight; a 7-point underdog, so a rout could take carries away",
+        "actual": null,
+        "result": "open"
+      }
+    ]
+  }
+]

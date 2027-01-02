@@ -1,0 +1,527 @@
+[
+  {
+    "sport": "nba",
+    "event": "401910211",
+    "date": "2026-12-29",
+    "game": "CHI@ATL",
+    "start": "2026-12-30T00:00Z",
+    "loggedAt": "2026-12-29T22:44:38.411Z",
+    "note": "Not placed. Atlanta without Jalen Johnson; McCollum and Kispert (personal reasons) are back. Jalen Smith out for Chicago, Claxton available.",
+    "legs": [
+      {
+        "player": "Tre Jones",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.67,
+        "price": 0.64,
+        "read": 0.74,
+        "why": "Cleared in 12 of his last 12; steady scoring in a 20 to 24 minute role",
+        "actual": 13,
+        "result": "hit"
+      },
+      {
+        "player": "Onyeka Okongwu",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.79,
+        "price": 0.77,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; passing out of a big frontcourt role with Johnson out",
+        "actual": 0,
+        "result": "miss"
+      },
+      {
+        "player": "Matas Buzelis",
+        "market": "threes",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.6,
+        "price": 0.58,
+        "read": 0.64,
+        "why": "Cleared in 9 of his last 12; regular volume from three",
+        "actual": 0,
+        "result": "miss"
+      },
+      {
+        "player": "Dyson Daniels",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.83,
+        "price": 0.81,
+        "read": 0.86,
+        "why": "Cleared in 11 of his last 12; more rebounds available with Johnson out",
+        "actual": 15,
+        "result": "hit"
+      }
+    ],
+    "lesson": "Bad luck: Okongwu played 29 minutes with no assists, and Buzelis went 0 of 8 from three, so the volume read was right."
+  },
+  {
+    "sport": "nba",
+    "event": "401910213",
+    "date": "2026-12-29",
+    "game": "LAC@IND",
+    "start": "2026-12-30T00:00Z",
+    "loggedAt": "2026-12-29T22:44:38.524Z",
+    "note": "Not placed. Indiana favoured by 9.5, so late minutes could be cut. Haliburton out; Siakam back from a personal absence; Garland doubtful for LA. Zubac faces his former team (noted, not priced).",
+    "legs": [
+      {
+        "player": "Andrew Nembhard",
+        "market": "assists",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.81,
+        "price": 0.8,
+        "read": 0.8,
+        "why": "Cleared in 10 of his last 12; runs the offence with Haliburton out",
+        "actual": 9,
+        "result": "hit"
+      },
+      {
+        "player": "Ivica Zubac",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.74,
+        "price": 0.74,
+        "read": 0.73,
+        "why": "Cleared in 9 of his last 12; regular starter minutes",
+        "actual": 11,
+        "result": "hit"
+      },
+      {
+        "player": "Pascal Siakam",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.64,
+        "price": 0.64,
+        "read": 0.66,
+        "why": "Cleared in 8 of his last 11; first option; one game off may cost rhythm",
+        "actual": 26,
+        "result": "hit"
+      },
+      {
+        "player": "Aaron Nesmith",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.56,
+        "price": 0.54,
+        "read": 0.62,
+        "why": "Cleared in 8 of his last 11; 15 or more in 5 straight, missed the last game",
+        "actual": 14,
+        "result": "miss"
+      }
+    ],
+    "lesson": "One point short: Nesmith had 14 on 15 shots in 35 minutes. The read was fine."
+  },
+  {
+    "sport": "nba",
+    "event": "401910214",
+    "date": "2026-12-29",
+    "game": "MIA@DAL",
+    "start": "2026-12-30T01:00Z",
+    "loggedAt": "2026-12-29T22:44:38.643Z",
+    "note": "Not placed. Dallas without Irving, Washington and Lively. Klay Thompson faces a former team (noted, not priced).",
+    "legs": [
+      {
+        "player": "Cooper Flagg",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.74,
+        "price": 0.71,
+        "read": 0.82,
+        "why": "Cleared in 12 of his last 12; plays 33 to 40 minutes; Washington and Lively out",
+        "actual": 11,
+        "result": "hit"
+      },
+      {
+        "player": "Giannis Antetokounmpo",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.84,
+        "price": 0.82,
+        "read": 0.85,
+        "why": "Cleared in 10 of his last 11; first option",
+        "actual": 12,
+        "result": "miss"
+      },
+      {
+        "player": "Klay Thompson",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.74,
+        "why": "Cleared in 10 of his last 12; steady shot volume",
+        "actual": 13,
+        "result": "hit"
+      },
+      {
+        "player": "Bobby Portis",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.61,
+        "price": 0.59,
+        "read": 0.64,
+        "why": "Cleared in 10 of his last 12; minutes swing from 12 to 20",
+        "actual": 0,
+        "result": "miss"
+      }
+    ],
+    "lesson": "Portis was a bad read: he played 4 minutes, and the 12 to 20 minute swing was flagged but still logged. Giannis was 4 of 15 in 34 minutes, which is bad luck."
+  },
+  {
+    "sport": "nba",
+    "event": "401910215",
+    "date": "2026-12-29",
+    "game": "SA@MEM",
+    "start": "2026-12-30T01:00Z",
+    "loggedAt": "2026-12-29T22:44:38.679Z",
+    "note": "Not placed. Wembanyama questionable at log time, so no leg depends on him; Kornet likely starts if he sits. Fox and Keldon Johnson out.",
+    "legs": [
+      {
+        "player": "Julian Champagnie",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.76,
+        "price": 0.74,
+        "read": 0.8,
+        "why": "Cleared in 11 of his last 12; over 30 minutes most nights",
+        "actual": 6,
+        "result": "hit"
+      },
+      {
+        "player": "Cedric Coward",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.67,
+        "price": 0.66,
+        "read": 0.69,
+        "why": "Cleared in 9 of his last 12; 15 or more in 5 straight",
+        "actual": 19,
+        "result": "hit"
+      },
+      {
+        "player": "Stephon Castle",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.68,
+        "why": "Cleared in 9 of his last 12; more of the ball with Fox out",
+        "actual": 19,
+        "result": "hit"
+      },
+      {
+        "player": "Isaiah Stewart",
+        "market": "rebounds",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.68,
+        "why": "Cleared in 11 of his last 12; bench minutes swing from 12 to 23",
+        "actual": 5,
+        "result": "hit"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910216",
+    "date": "2026-12-29",
+    "game": "MIL@OKC",
+    "start": "2026-12-30T01:00Z",
+    "loggedAt": "2026-12-29T22:44:38.718Z",
+    "note": "Not placed. Oklahoma City favoured by 12.5: blowout risk. Holmgren, Jalen Williams, Jaylin Williams and Wallace out. Milwaukee without Rollins, Kuzma, Jaquez and Turner.",
+    "legs": [
+      {
+        "player": "Jared McCain",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.78,
+        "why": "Cleared in 11 of his last 12; 15 or more in 5 straight",
+        "actual": 16,
+        "result": "hit"
+      },
+      {
+        "player": "Aday Mara",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.74,
+        "price": 0.72,
+        "read": 0.77,
+        "why": "Cleared in 10 of his last 11; Holmgren and Jaylin Williams out; Hartenstein may return and take minutes",
+        "actual": 13,
+        "result": "hit"
+      },
+      {
+        "player": "Kel'el Ware",
+        "market": "rebounds",
+        "side": "over",
+        "line": 7.5,
+        "p": 0.78,
+        "price": 0.76,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; Turner out",
+        "actual": 10,
+        "result": "hit"
+      },
+      {
+        "player": "Tyler Herro",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.67,
+        "price": 0.66,
+        "read": 0.68,
+        "why": "Cleared in 6 of his last 8; more ball handling with Rollins out",
+        "actual": 4,
+        "result": "hit"
+      }
+    ]
+  },
+  {
+    "sport": "nba",
+    "event": "401910212",
+    "date": "2026-12-29",
+    "game": "ORL@CHA",
+    "start": "2026-12-30T00:00Z",
+    "loggedAt": "2026-12-29T22:48:59.407Z",
+    "note": "Not placed. Orlando without Banchero, Wagner, Bitadze and Isaac. Charlotte without Knueppel and White; Naz Reid back, Diabate probable. Low total (204.5).",
+    "legs": [
+      {
+        "player": "Desmond Bane",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.78,
+        "price": 0.76,
+        "read": 0.82,
+        "why": "Cleared in 11 of his last 12; first option with Banchero and Wagner out",
+        "actual": 3,
+        "result": "miss"
+      },
+      {
+        "player": "Tristan da Silva",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.75,
+        "why": "Cleared in 10 of his last 12; 10 or more in 6 straight; starter minutes",
+        "actual": 10,
+        "result": "hit"
+      },
+      {
+        "player": "Wendell Carter Jr.",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.75,
+        "price": 0.73,
+        "read": 0.79,
+        "why": "Cleared in 10 of his last 11; main big with Bitadze out",
+        "actual": 6,
+        "result": "hit"
+      },
+      {
+        "player": "Anthony Black",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.66,
+        "price": 0.65,
+        "read": 0.68,
+        "why": "Cleared in 9 of his last 12; more ball handling; close to a coin flip above the price",
+        "actual": 6,
+        "result": "hit"
+      }
+    ],
+    "lesson": "Bad luck: Bane was 1 of 10 with 5 fouls in a 23-point loss."
+  },
+  {
+    "sport": "nba",
+    "event": "401910217",
+    "date": "2026-12-29",
+    "game": "BKN@POR",
+    "start": "2026-12-30T03:00Z",
+    "loggedAt": "2026-12-29T22:48:59.476Z",
+    "note": "Not placed. Portland favoured by 9.5: blowout risk. Clingan questionable, Sharpe out, Lillard available after a calf listing.",
+    "legs": [
+      {
+        "player": "Deni Avdija",
+        "market": "rebounds",
+        "side": "over",
+        "line": 5.5,
+        "p": 0.73,
+        "price": 0.71,
+        "read": 0.77,
+        "why": "Cleared in 11 of his last 12; 32 to 44 minutes; more boards if Clingan sits",
+        "actual": 9,
+        "result": "hit"
+      },
+      {
+        "player": "Toumani Camara",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.72,
+        "price": 0.7,
+        "read": 0.77,
+        "why": "Cleared in 11 of his last 12; 10 or more in 9 straight",
+        "actual": 8,
+        "result": "miss"
+      },
+      {
+        "player": "Jrue Holiday",
+        "market": "points",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.67,
+        "price": 0.66,
+        "read": 0.69,
+        "why": "Cleared in 6 of his last 7; small sample since returning; Lillard could take shots",
+        "actual": 23,
+        "result": "hit"
+      },
+      {
+        "player": "Egor Demin",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.68,
+        "price": 0.66,
+        "read": 0.73,
+        "why": "Cleared in 10 of his last 11; bench minutes near 20",
+        "actual": 2,
+        "result": "hit"
+      }
+    ],
+    "lesson": "Camara had 8 points on 9 shots in 37 minutes. Lillard's return may have cost him shots; one game is not enough to say."
+  },
+  {
+    "sport": "nba",
+    "event": "401910218",
+    "date": "2026-12-29",
+    "game": "PHI@SAC",
+    "start": "2026-12-30T03:00Z",
+    "loggedAt": "2026-12-29T22:48:59.514Z",
+    "note": "Not placed. Three legs only: Embiid and LeBron were questionable at log time, so nothing rides on them, and no fourth leg was worth it. Jaylen Brown and Keegan Murray out.",
+    "legs": [
+      {
+        "player": "VJ Edgecombe",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.69,
+        "price": 0.67,
+        "read": 0.7,
+        "why": "Cleared in 10 of his last 12; more creation with Brown out, more still if LeBron sits",
+        "actual": 4,
+        "result": "hit"
+      },
+      {
+        "player": "Darius Acuff Jr.",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.72,
+        "price": 0.71,
+        "read": 0.74,
+        "why": "Cleared in 10 of his last 12; lead scorer on heavy minutes",
+        "actual": 14,
+        "result": "miss"
+      },
+      {
+        "player": "Zach LaVine",
+        "market": "points",
+        "side": "over",
+        "line": 14.5,
+        "p": 0.68,
+        "price": 0.68,
+        "read": 0.66,
+        "why": "Cleared in 5 of his last 7; 33 or more minutes in the last two",
+        "actual": 7,
+        "result": "miss"
+      }
+    ],
+    "lesson": "Two scorers on the same side of a 43-point loss: Acuff was 4 of 15 and LaVine played 20 minutes. Points overs on a big underdog share the same blowout risk."
+  },
+  {
+    "sport": "nba",
+    "event": "401910219",
+    "date": "2026-12-29",
+    "game": "HOU@LAL",
+    "start": "2026-12-30T03:30Z",
+    "loggedAt": "2026-12-29T22:48:59.562Z",
+    "note": "Not placed. Doncic and Eason questionable at log time, so no leg on either. Marcus Smart faces a former team (noted, not priced).",
+    "legs": [
+      {
+        "player": "Austin Reaves",
+        "market": "assists",
+        "side": "over",
+        "line": 3.5,
+        "p": 0.76,
+        "price": 0.74,
+        "read": 0.82,
+        "why": "Cleared in 12 of his last 12; rises further if Doncic sits",
+        "actual": 7,
+        "result": "hit"
+      },
+      {
+        "player": "Walker Kessler",
+        "market": "rebounds",
+        "side": "over",
+        "line": 9.5,
+        "p": 0.65,
+        "price": 0.63,
+        "read": 0.7,
+        "why": "Cleared in 10 of his last 12; 10 or more in 10 of 12",
+        "actual": 14,
+        "result": "hit"
+      },
+      {
+        "player": "Alperen Sengun",
+        "market": "points",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.63,
+        "price": 0.61,
+        "read": 0.66,
+        "why": "Cleared in 8 of his last 11; 25 or more in 4 straight",
+        "actual": 28,
+        "result": "hit"
+      },
+      {
+        "player": "Marcus Smart",
+        "market": "assists",
+        "side": "over",
+        "line": 1.5,
+        "p": 0.77,
+        "price": 0.75,
+        "read": 0.83,
+        "why": "Cleared in 12 of his last 12; steady passing in bench minutes",
+        "actual": 2,
+        "result": "hit"
+      }
+    ]
+  }
+]

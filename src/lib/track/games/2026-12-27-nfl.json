@@ -1,0 +1,58 @@
+[
+  {
+    "sport": "nfl",
+    "event": "401873154",
+    "date": "2026-12-27",
+    "game": "JAX@DAL",
+    "start": "2026-12-28T01:20Z",
+    "loggedAt": "2026-12-28T00:32:58.775Z",
+    "note": "4-man, not placed. About +620 at Kalshi prices. Flournoy 30+ (52c) was the bigger-payout swap.",
+    "legs": [
+      {
+        "player": "Bhayshul Tuten",
+        "market": "anytime touchdown",
+        "side": "over",
+        "line": 0.5,
+        "p": 0.65,
+        "price": 0.63,
+        "why": "Scored in 8 of 12; 20 and 21 carries the last two weeks",
+        "actual": 1,
+        "result": "hit"
+      },
+      {
+        "player": "CeeDee Lamb",
+        "market": "anytime touchdown",
+        "side": "over",
+        "line": 0.5,
+        "p": 0.54,
+        "price": 0.53,
+        "why": "Scored in 8 of 14; Travis Hunter out",
+        "actual": 0,
+        "result": "miss"
+      },
+      {
+        "player": "Bhayshul Tuten",
+        "market": "rushing yards",
+        "side": "over",
+        "line": 59.5,
+        "p": 0.66,
+        "price": 0.63,
+        "why": "Cleared in 9 of 12; Dallas allowed 208 and 190 rushing yards in its last two",
+        "actual": 55,
+        "result": "miss"
+      },
+      {
+        "player": "Ryan Flournoy",
+        "market": "receiving yards",
+        "side": "over",
+        "line": 19.5,
+        "p": 0.72,
+        "price": 0.66,
+        "why": "Cleared in 12 of 13; Ferguson on injured reserve",
+        "actual": 0,
+        "result": "miss"
+      }
+    ],
+    "lesson": "Flournoy 20+ was a bad read: the stated 72% leaned on a 12-of-13 log, above a 66c price, and he had 2 targets and no catches. Tuten 60+ missed by 5 yards because Dobbins took 13 carries to his 15, a split flagged beforehand but not priced in."
+  }
+]
